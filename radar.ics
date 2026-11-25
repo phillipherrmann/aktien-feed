@@ -1,0 +1,1073 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//aktien//Global Radar//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global Radar
+X-WR-TIMEZONE:Europe/Berlin
+X-WR-CALDESC:Wichtige Makro- und Unternehmenstermine (automatisch gepflegt)
+X-APPLE-CALENDAR-COLOR:#AF52DE
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:radar-devpi-202611@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:📈 Inflation Deutschland
+DESCRIPTION:Vorläufige deutsche Inflationsrate für November – gibt kurz
+  vor der Euro-Schnellschätzung die Richtung für die EZB vor.\nQuelle: ht
+ tps://www.destatis.de/DE/Presse/Termine/_inhalt.html
+URL:https://www.destatis.de/DE/Presse/Termine/_inhalt.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Deutschland
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202611@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20261201T100000Z
+DTEND:20261201T103000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für November – Hauptgru
+ ndlage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.
+ eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-nfp-202611@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20261204T133000Z
+DTEND:20261204T140000Z
+TRANSP:OPAQUE
+SUMMARY:👷 US-Arbeitsmarktbericht
+DESCRIPTION:Neue Stellen und Arbeitslosenquote für November zeigen\, ob di
+ e US-Wirtschaft heiß läuft oder abkühlt – wichtig für Fed und US-Akt
+ ien.\nQuelle: https://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:👷 US-Arbeitsmarktbericht
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20261209@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-uscpi-202611@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+TRANSP:OPAQUE
+SUMMARY:📈 US-Inflation (CPI)
+DESCRIPTION:Die US-Inflation für November entscheidet mit über den Zinspf
+ ad der Fed – Überraschungen bewegen Nasdaq und Dollar sofort.\nQuelle: 
+ https://www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 US-Inflation (CPI)
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-gipfel-g20-2026@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:🌍 G20-Gipfel (Miami)
+DESCRIPTION:Treffen der größten Volkswirtschaften unter US-Vorsitz – Si
+ gnale zu Handel\, Zöllen und China beeinflussen globale Aktienmärkte.\nQ
+ uelle: https://en.wikipedia.org/wiki/2026_G20_Miami_summit
+URL:https://en.wikipedia.org/wiki/2026_G20_Miami_summit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌍 G20-Gipfel (Miami)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20261217@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20261217T131500Z
+DTEND:20261217T134500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-devpi-202612@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:📈 Inflation Deutschland
+DESCRIPTION:Vorläufige deutsche Inflationsrate für Dezember – gibt kurz
+  vor der Euro-Schnellschätzung die Richtung für die EZB vor.\nQuelle: ht
+ tps://www.destatis.de/DE/Presse/Termine/_inhalt.html
+URL:https://www.destatis.de/DE/Presse/Termine/_inhalt.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Deutschland
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202612@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270106T100000Z
+DTEND:20270106T103000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Dezember – Hauptgru
+ ndlage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.
+ eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-gipfel-wef-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:🌍 WEF Davos
+DESCRIPTION:Spitzen aus Politik\, Notenbanken und Tech-Konzernen geben dort
+  Ausblicke\, die den Ton fürs Börsenjahr setzen.\nQuelle: https://www.da
+ vos.ch/en/experience/events/world-economic-forum-annual-meeting-2027
+URL:https://www.davos.ch/en/experience/events/world-economic-forum-annual-m
+ eeting-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌍 WEF Davos
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-earn-now-2026q4@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:📊 Quartalszahlen ServiceNow (Q4 2026) (voraussichtlich)
+DESCRIPTION:Worauf es ankommt: Abo-Umsatz\, cRPO und Verlängerungsquote. E
+ rwartung der Analysten: Umsatz ca. 4\,37 Mrd. USD\, Gewinn je Aktie 1\,07 
+ USD. Datum noch nicht von der Firma bestätigt.\nQuelle: Yahoo Finance htt
+ ps://finance.yahoo.com/quote/NOW/
+URL:https://finance.yahoo.com/quote/NOW/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 Quartalszahlen ServiceNow (Q4 2026) (voraussichtlich)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20270127@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270127T190000Z
+DTEND:20270127T193000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-earn-sap-2026q4@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:📊 Quartalszahlen SAP (Q4 2026) (voraussichtlich)
+DESCRIPTION:Worauf es ankommt: Wachstum des Cloud-Auftragsbestands (Current
+  Cloud Backlog). Erwartung der Analysten: Umsatz ca. 10\,76 Mrd. EUR\, Gew
+ inn je Aktie 1\,98 EUR. Datum noch nicht von der Firma bestätigt.\nQuelle
+ : Yahoo Finance https://finance.yahoo.com/quote/SAP.DE/
+URL:https://finance.yahoo.com/quote/SAP.DE/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 Quartalszahlen SAP (Q4 2026) (voraussichtlich)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-usbip-2026q4@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270128T133000Z
+DTEND:20270128T140000Z
+TRANSP:OPAQUE
+SUMMARY:📊 US-BIP Q4
+DESCRIPTION:Erste Schätzung des US-Wachstums im 4. Quartal 2026 – zeigt\
+ , ob die US-Konjunktur (und damit Unternehmensgewinne) trägt.\nQuelle: ht
+ tps://www.bea.gov/news/schedule
+URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 US-BIP Q4
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-devpi-202701@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:📈 Inflation Deutschland
+DESCRIPTION:Vorläufige deutsche Inflationsrate für Januar – gibt kurz v
+ or der Euro-Schnellschätzung die Richtung für die EZB vor.\nQuelle: http
+ s://www.destatis.de/DE/Presse/Termine/_inhalt.html
+URL:https://www.destatis.de/DE/Presse/Termine/_inhalt.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Deutschland
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-eubip-2026q4@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270129T100000Z
+DTEND:20270129T103000Z
+TRANSP:OPAQUE
+SUMMARY:📊 BIP Eurozone Q4
+DESCRIPTION:Erste Schätzung des Euro-Wachstums im 4. Quartal 2026 – zeig
+ t\, ob Europas Wirtschaft wächst oder in die Rezession rutscht.\nQuelle: 
+ https://ec.europa.eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 BIP Eurozone Q4
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202701@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270202T100000Z
+DTEND:20270202T103000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Januar – Hauptgrund
+ lage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu
+ /eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-earn-ftnt-2026q4@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+SUMMARY:📊 Quartalszahlen Fortinet (Q4 2026) (voraussichtlich)
+DESCRIPTION:Worauf es ankommt: Billings und Produktumsatz. Erwartung der An
+ alysten: Umsatz ca. 2\,20 Mrd. USD\, Gewinn je Aktie 0\,94 USD. Datum noch
+  nicht von der Firma bestätigt.\nQuelle: Yahoo Finance https://finance.ya
+ hoo.com/quote/FTNT/
+URL:https://finance.yahoo.com/quote/FTNT/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 Quartalszahlen Fortinet (Q4 2026) (voraussichtlich)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20270204@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270204T131500Z
+DTEND:20270204T134500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-earn-cgc-2027q3@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:📊 Quartalszahlen Canopy Growth (Q3 2027) (voraussichtlich)
+DESCRIPTION:Worauf es ankommt: Cash-Verbrauch und Cannabis-Umsatz in Kanada
+ . Erwartung der Analysten: Umsatz ca. 90 Mio. CAD\, Gewinn je Aktie −0\,
+ 01 USD. Das Quartal endet im Dezember 2026 (abweichendes Geschäftsjahr). 
+ Datum noch nicht von der Firma bestätigt.\nQuelle: Yahoo Finance https://
+ finance.yahoo.com/quote/CGC/
+URL:https://finance.yahoo.com/quote/CGC/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 Quartalszahlen Canopy Growth (Q3 2027) (voraussichtlich)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-earn-qbts-2026q4@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+TRANSP:TRANSPARENT
+SUMMARY:📊 Quartalszahlen D-Wave Quantum (Q4 2026) (voraussichtlich)
+DESCRIPTION:Worauf es ankommt: Auftragseingang (Bookings) und Cash-Reserve.
+  Erwartung der Analysten: Umsatz ca. 26 Mio. USD\, Gewinn je Aktie −0\,0
+ 6 USD. Datum noch nicht von der Firma bestätigt.\nQuelle: Yahoo Finance h
+ ttps://finance.yahoo.com/quote/QBTS/
+URL:https://finance.yahoo.com/quote/QBTS/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 Quartalszahlen D-Wave Quantum (Q4 2026) (voraussichtlich)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-devpi-202702@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:📈 Inflation Deutschland
+DESCRIPTION:Vorläufige deutsche Inflationsrate für Februar – gibt kurz 
+ vor der Euro-Schnellschätzung die Richtung für die EZB vor.\nQuelle: htt
+ ps://www.destatis.de/DE/Presse/Termine/_inhalt.html
+URL:https://www.destatis.de/DE/Presse/Termine/_inhalt.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Deutschland
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202702@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270302T100000Z
+DTEND:20270302T103000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Februar – Hauptgrun
+ dlage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.e
+ u/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20270317@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270317T180000Z
+DTEND:20270317T183000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 19:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20270318@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270318T131500Z
+DTEND:20270318T134500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-devpi-202703@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:📈 Inflation Deutschland
+DESCRIPTION:Vorläufige deutsche Inflationsrate für März – gibt kurz vo
+ r der Euro-Schnellschätzung die Richtung für die EZB vor.\nQuelle: https
+ ://www.destatis.de/DE/Presse/Termine/_inhalt.html
+URL:https://www.destatis.de/DE/Presse/Termine/_inhalt.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Deutschland
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202703@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270401T090000Z
+DTEND:20270401T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für März – Hauptgrundl
+ age der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu/
+ eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-fr-praesident-1-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Präsidentschaftswahl Frankreich (1. Wahlgang)
+DESCRIPTION:Ein Erfolg EU-kritischer Parteien kann Euro\, Staatsanleihen un
+ d europäische Aktien im Welt-ETF unter Druck setzen.\nQuelle: https://www
+ .service-public.gouv.fr/particuliers/actualites/A15053
+URL:https://www.service-public.gouv.fr/particuliers/actualites/A15053
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Präsidentschaftswahl Frankreich (1. Wahlgang)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-lt-saarland-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Landtagswahl Saarland
+DESCRIPTION:Stimmungstest für die Bundesregierung\; Marktwirkung gering\, 
+ politisch aber Signal für Berlin.\nQuelle: https://www.wahlrecht.de/termi
+ ne.htm
+URL:https://www.wahlrecht.de/termine.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Landtagswahl Saarland
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-lt-schleswig-holstein-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Landtagswahl Schleswig-Holstein
+DESCRIPTION:Stimmungstest für die Bundesregierung\; Marktwirkung gering\, 
+ politisch aber Signal für Berlin.\nQuelle: https://www.wahlrecht.de/termi
+ ne.htm
+URL:https://www.wahlrecht.de/termine.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Landtagswahl Schleswig-Holstein
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-lt-nrw-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Landtagswahl Nordrhein-Westfalen
+DESCRIPTION:Größtes Bundesland – das wichtigste Stimmungsbarometer für
+  die Koalition in Berlin vor 2029.\nQuelle: https://www.wahlrecht.de/termi
+ ne.htm
+URL:https://www.wahlrecht.de/termine.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Landtagswahl Nordrhein-Westfalen
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20270428@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270428T180000Z
+DTEND:20270428T183000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20270429@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270429T121500Z
+DTEND:20270429T124500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-usbip-2027q1@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270429T123000Z
+DTEND:20270429T130000Z
+TRANSP:OPAQUE
+SUMMARY:📊 US-BIP Q1
+DESCRIPTION:Erste Schätzung des US-Wachstums im 1. Quartal 2027 – zeigt\
+ , ob die US-Konjunktur (und damit Unternehmensgewinne) trägt.\nQuelle: ht
+ tps://www.bea.gov/news/schedule
+URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 US-BIP Q1
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-eubip-2027q1@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270430T090000Z
+DTEND:20270430T093000Z
+TRANSP:OPAQUE
+SUMMARY:📊 BIP Eurozone Q1
+DESCRIPTION:Erste Schätzung des Euro-Wachstums im 1. Quartal 2027 – zeig
+ t\, ob Europas Wirtschaft wächst oder in die Rezession rutscht.\nQuelle: 
+ https://ec.europa.eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 BIP Eurozone Q1
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-fr-praesident-2-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Präsidentschaftswahl Frankreich (Stichwahl)
+DESCRIPTION:Die Stichwahl entscheidet über Frankreichs EU- und Haushaltsku
+ rs – größter politischer Risikotermin Europas 2027.\nQuelle: https://w
+ ww.service-public.gouv.fr/particuliers/actualites/A15053
+URL:https://www.service-public.gouv.fr/particuliers/actualites/A15053
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Präsidentschaftswahl Frankreich (Stichwahl)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202704@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270503T090000Z
+DTEND:20270503T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für April – Hauptgrundl
+ age der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu/
+ eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-lt-bremen-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Bürgerschaftswahl Bremen
+DESCRIPTION:Stimmungstest für die Bundesregierung\; Marktwirkung gering.\n
+ Quelle: https://www.wahlrecht.de/termine.htm
+URL:https://www.wahlrecht.de/termine.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Bürgerschaftswahl Bremen
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202705@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270601T090000Z
+DTEND:20270601T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Mai – Hauptgrundlag
+ e der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu/eu
+ rostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20270609@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270609T180000Z
+DTEND:20270609T183000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20270610@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270610T121500Z
+DTEND:20270610T124500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202706@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270701T090000Z
+DTEND:20270701T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Juni – Hauptgrundla
+ ge der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu/e
+ urostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20270722@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270722T121500Z
+DTEND:20270722T124500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20270728@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270728T180000Z
+DTEND:20270728T183000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-usbip-2027q2@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270729T123000Z
+DTEND:20270729T130000Z
+TRANSP:OPAQUE
+SUMMARY:📊 US-BIP Q2
+DESCRIPTION:Erste Schätzung des US-Wachstums im 2. Quartal 2027 – zeigt\
+ , ob die US-Konjunktur (und damit Unternehmensgewinne) trägt.\nQuelle: ht
+ tps://www.bea.gov/news/schedule
+URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 US-BIP Q2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-eubip-2027q2@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270730T090000Z
+DTEND:20270730T093000Z
+TRANSP:OPAQUE
+SUMMARY:📊 BIP Eurozone Q2
+DESCRIPTION:Erste Schätzung des Euro-Wachstums im 2. Quartal 2027 – zeig
+ t\, ob Europas Wirtschaft wächst oder in die Rezession rutscht.\nQuelle: 
+ https://ec.europa.eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 BIP Eurozone Q2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202707@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270803T090000Z
+DTEND:20270803T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Juli – Hauptgrundla
+ ge der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu/e
+ urostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202708@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270901T090000Z
+DTEND:20270901T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für August – Hauptgrund
+ lage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.eu
+ /eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20270909@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270909T121500Z
+DTEND:20270909T124500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20270915@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20270915T180000Z
+DTEND:20270915T183000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-lt-niedersachsen-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Landtagswahl Niedersachsen
+DESCRIPTION:Letzter großer Stimmungstest des Jahres für die Bundesregieru
+ ng (Industrie-/Autoland\, VW).\nQuelle: https://www.wahlrecht.de/termine.h
+ tm
+URL:https://www.wahlrecht.de/termine.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Landtagswahl Niedersachsen
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202709@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271001T090000Z
+DTEND:20271001T093000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für September – Hauptgr
+ undlage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa
+ .eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-wahl-ar-praesident-2027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:🗳️ Präsidentschaftswahl Argentinien (voraussichtlich)
+DESCRIPTION:Test für Mileis Reformkurs\; wichtig für Schwellenländer-Sti
+ mmung\, im Welt-ETF aber nur Randgewicht.\nQuelle: https://en.wikipedia.or
+ g/wiki/2027_national_electoral_calendar
+URL:https://en.wikipedia.org/wiki/2027_national_electoral_calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🗳️ Präsidentschaftswahl Argentinien (voraussichtlich)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20271027@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271027T180000Z
+DTEND:20271027T183000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20271028@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271028T121500Z
+DTEND:20271028T124500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-usbip-2027q3@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271028T123000Z
+DTEND:20271028T130000Z
+TRANSP:OPAQUE
+SUMMARY:📊 US-BIP Q3
+DESCRIPTION:Erste Schätzung des US-Wachstums im 3. Quartal 2027 – zeigt\
+ , ob die US-Konjunktur (und damit Unternehmensgewinne) trägt.\nQuelle: ht
+ tps://www.bea.gov/news/schedule
+URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 US-BIP Q3
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-eubip-2027q3@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271029T090000Z
+DTEND:20271029T093000Z
+TRANSP:OPAQUE
+SUMMARY:📊 BIP Eurozone Q3
+DESCRIPTION:Erste Schätzung des Euro-Wachstums im 3. Quartal 2027 – zeig
+ t\, ob Europas Wirtschaft wächst oder in die Rezession rutscht.\nQuelle: 
+ https://ec.europa.eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 BIP Eurozone Q3
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202710@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271104T100000Z
+DTEND:20271104T103000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für Oktober – Hauptgrun
+ dlage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.e
+ u/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-hvpi-202711@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271201T100000Z
+DTEND:20271201T103000Z
+TRANSP:OPAQUE
+SUMMARY:📈 Inflation Eurozone
+DESCRIPTION:Schnellschätzung der Euro-Inflation für November – Hauptgru
+ ndlage der EZB für den nächsten Zinsschritt.\nQuelle: https://ec.europa.
+ eu/eurostat/news/release-calendar
+URL:https://ec.europa.eu/eurostat/news/release-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📈 Inflation Eurozone
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-fed-20271208@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271208T190000Z
+DTEND:20271208T193000Z
+TRANSP:OPAQUE
+SUMMARY:🏦 Fed-Zinsentscheid
+DESCRIPTION:Der US-Leitzins bestimmt Bewertung von Tech-Wachstumsaktien und
+  Dollar – der wichtigste Einzeltermin fürs Depot. Pressekonferenz des F
+ ed-Vorsitzenden um 20:30 Uhr (deutsche Zeit).\nQuelle: https://www.federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 Fed-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-ezb-20271216@aktien-radar
+DTSTAMP:20261125T180544Z
+DTSTART:20271216T131500Z
+DTEND:20271216T134500Z
+TRANSP:OPAQUE
+SUMMARY:🏦 EZB-Zinsentscheid
+DESCRIPTION:Der Euro-Leitzins bewegt Euro/Dollar-Kurs und europäische Akti
+ en – wichtig für Welt-ETF und den Euro-Wert von US-Aktien. Pressekonfer
+ enz um 14:45 Uhr.\nQuelle: https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.de.html
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏦 EZB-Zinsentscheid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

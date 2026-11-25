@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aktien-Podcast</title>
+    <link>https://phillipherrmann.github.io/aktien-feed/</link>
+    <atom:link href="https://phillipherrmann.github.io/aktien-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Privater Podcast: In jeder Folge nehmen die Analysten Lena und Jonas ein Unternehmen auseinander – Geschichte, Geschäftsmodell, Zahlen, Burggraben, Zukunft und Bewertung. Gesprochen von KI-Stimmen. Keine Anlageberatung.</description>
+    <language>de</language>
+    <lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <itunes:author>Aktien-Podcast (KI)</itunes:author>
+    <itunes:summary>Privater Podcast: In jeder Folge nehmen die Analysten Lena und Jonas ein Unternehmen auseinander – Geschichte, Geschäftsmodell, Zahlen, Burggraben, Zukunft und Bewertung. Gesprochen von KI-Stimmen. Keine Anlageberatung.</itunes:summary>
+    <itunes:owner><itunes:name>Aktien-Podcast (KI)</itunes:name></itunes:owner>
+    <itunes:image href="https://phillipherrmann.github.io/aktien-feed/cover.png"/>
+    <image><url>https://phillipherrmann.github.io/aktien-feed/cover.png</url><title>Aktien-Podcast</title><link>https://phillipherrmann.github.io/aktien-feed/</link></image>
+    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>yes</itunes:block>
+
+  </channel>
+</rss>
