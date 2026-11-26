@@ -6,7 +6,7 @@
     <atom:link href="https://phillipherrmann.github.io/aktien-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Podcast: In jeder Folge nehmen die Analysten Lena und Jonas ein Unternehmen auseinander – Geschichte, Geschäftsmodell, Zahlen, Burggraben, Zukunft und Bewertung. Gesprochen von KI-Stimmen. Keine Anlageberatung.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 17:00:00 +0100</lastBuildDate>
     <itunes:author>Aktien-Podcast (KI)</itunes:author>
     <itunes:summary>Privater Podcast: In jeder Folge nehmen die Analysten Lena und Jonas ein Unternehmen auseinander – Geschichte, Geschäftsmodell, Zahlen, Burggraben, Zukunft und Bewertung. Gesprochen von KI-Stimmen. Keine Anlageberatung.</itunes:summary>
     <itunes:owner><itunes:name>Aktien-Podcast (KI)</itunes:name></itunes:owner>
@@ -16,6 +16,659 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
-
+    <item>
+      <title>Meta Platforms – das Unternehmen verstehen</title>
+      <itunes:title>Meta Platforms – das Unternehmen verstehen</itunes:title>
+      <description><![CDATA[<p>Meta verdient mit Werbung so viel wie nie, steckt aber fast alles in KI-Rechenzentren: vorübergehende Delle oder dauerhafter Umbau auf Kosten der Aktionäre? Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>02:01 Geschichte</li>
+<li>04:07 Geschäftsmodell und Produkte</li>
+<li>06:42 Kunden und Wechselkosten</li>
+<li>07:56 Zahlen</li>
+<li>11:15 Konkurrenz und Burggraben</li>
+<li>15:26 Zukunft, KI und Risiken</li>
+<li>18:40 Aktie und Bewertung</li>
+<li>22:17 Bull gegen Bear</li>
+<li>24:40 Score, innerer Wert und Kaufpreise</li>
+<li>27:22 Drei Fragen an dich</li>
+<li>28:15 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 22.11.2026, Kurs 510,32 €)</strong></p>
+<ul>
+<li>3M-Score <strong>68/100</strong> (Meaning/Moat/Management 7/8/5) – unter 70: laut Regel kein Watchlist-Vorschlag</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 186,48 € (6 %) · <strong>mittel 421,23 € (10 %)</strong> · gut 566,98 € (14 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>379,11 €</strong> · fair bis <strong>463,35 €</strong> · darüber zu teuer → aktuell <strong>zu teuer</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Meta ist mit Facebook, Instagram und WhatsApp der größte Werbekonzern der Welt mit über zehn Jahren sehr hoher Kapitalrendite, aber die riesigen KI-Investitionen, die Reality-Labs-Verluste und Zuckerbergs Stimmenmehrheit halten den Score unter 70.</li>
+<li>Größtes Risiko: Zahlen sich die KI-Rechenzentren (2026 rund 135–145 Mrd. Dollar Investitionen) nicht aus, bleibt der freie Cashflow niedrig oder wird 2027 sogar negativ, während Schulden und Milliardenstrafen aus Jugendschutz- und Datenschutzklagen dazukommen.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Umsatz Q3 2026: 64,6 Mrd. $ (+26 %), Preis pro Anzeige +14 %, 3,64 Mrd. tägliche Nutzer</li>
+<li>Free Cashflow Q3 2026: −2,1 Mrd. $ bei 34,9 Mrd. $ Investitionen; Capex-Plan 2026: 135–145 Mrd. $</li>
+<li>Free Cashflow letzte 4 Quartale (bis 30.09.2026): 25,1 Mrd. $ – 2024 waren es noch 52,1 Mrd. $</li>
+<li>Kapitalaufnahme Okt./Nov. 2026: 46 Mio. neue Aktien (~28,7 Mrd. $), 12,5 Mrd. $ Pflichtwandler, 15 Mrd. $ + 9 Mrd. € Anleihen</li>
+<li>Kurs 20.11.2026: 560,84 $ (≈ 511 €), −28 % vom Hoch 777,59 $ (24.09.2026); KGV rund 19</li>
+<li>Besitzer-Rendite (Owner Earnings, TTM): je nach Annahme zur Erhaltungsinvestition 2–8 %, vs. Welt-ETF 4,5 % und Bundesanleihe 3,35 %</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Jugendschutz-Vergleich: Meta nennt bis zu 18,59 Mrd. $, Medien und Generalstaatsanwälte rund 17 Mrd. $ (Teil hängt von YouTube/TikTok ab)</li>
+<li>Erhaltungsinvestitionen veröffentlicht Meta nicht – die Besitzer-Rendite schwankt je nach Annahme zwischen 2 und 8 %</li>
+<li>Marktanteile Werbung (Meta vs. Google) nur aus eMarketer-Prognosen, je nach Stand ca. 21–27 %</li>
+<li>Capex 2027 hat Meta noch nicht genannt; Analystenschätzungen liegen weit auseinander</li>
+<li>Hinweis zum Schnellcheck: Die Aktie ist seit dem Check vom 17.11. im breiten KI-Ausverkauf um gut 10 % gefallen, bleibt aber laut deiner Regel zu teuer; mittel und gut rechnen mit dem freien Cashflow von 2023–2025, weil die KI-Investitionen ihn gerade drücken. Die Zahlen fürs 4. Quartal und die Investitionspläne für 2027 kommen erst Ende Januar 2027.</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm">Meta: Ergebnis 3. Quartal 2026 (SEC 8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">Meta: Quartalsbericht 10-Q Q3 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta: Jahresbericht 10-K 2025</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm">Meta: Klasse-C-Aktie und Gründervereinbarung (8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm">Meta: Pflichtwandler und Forward-Aktienverkauf (8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm">Meta: USD-Anleihen November 2026 (8-K)</a></li>
+<li><a href="https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf">Meta: Transkript der Q3-Telefonkonferenz</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm">Meta: Proxy Statement 2026 (Stimmrechte, Vergütung)</a></li>
+<li><a href="https://www.bundesbank.de/resource/blob/964560/2f4b5cca2770b92ce97027fb87fa83a2/472B63F073F071307366337C94F8C870/2026-11-17-rendite-download.pdf">Bundesbank: Rendite Bundesanleihen 17.11.2026</a></li>
+<li><a href="https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb">MSCI World Factsheet (KGV)</a></li>
+<li><a href="https://www.npr.org/2026/08/26/nx-s1-5944781/meta-settlemet-child-safety-lawsuit">NPR: 17-Mrd.-$-Vergleich zum Jugendschutz</a></li>
+<li><a href="https://www.fool.com/investing/2026/10/22/why-meta-platforms-stock-took-a-hit-today/">Motley Fool: Warum die Aktie nach Q3 fiel</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></description>
+      <content:encoded><![CDATA[<p>Meta verdient mit Werbung so viel wie nie, steckt aber fast alles in KI-Rechenzentren: vorübergehende Delle oder dauerhafter Umbau auf Kosten der Aktionäre? Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>02:01 Geschichte</li>
+<li>04:07 Geschäftsmodell und Produkte</li>
+<li>06:42 Kunden und Wechselkosten</li>
+<li>07:56 Zahlen</li>
+<li>11:15 Konkurrenz und Burggraben</li>
+<li>15:26 Zukunft, KI und Risiken</li>
+<li>18:40 Aktie und Bewertung</li>
+<li>22:17 Bull gegen Bear</li>
+<li>24:40 Score, innerer Wert und Kaufpreise</li>
+<li>27:22 Drei Fragen an dich</li>
+<li>28:15 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 22.11.2026, Kurs 510,32 €)</strong></p>
+<ul>
+<li>3M-Score <strong>68/100</strong> (Meaning/Moat/Management 7/8/5) – unter 70: laut Regel kein Watchlist-Vorschlag</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 186,48 € (6 %) · <strong>mittel 421,23 € (10 %)</strong> · gut 566,98 € (14 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>379,11 €</strong> · fair bis <strong>463,35 €</strong> · darüber zu teuer → aktuell <strong>zu teuer</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Meta ist mit Facebook, Instagram und WhatsApp der größte Werbekonzern der Welt mit über zehn Jahren sehr hoher Kapitalrendite, aber die riesigen KI-Investitionen, die Reality-Labs-Verluste und Zuckerbergs Stimmenmehrheit halten den Score unter 70.</li>
+<li>Größtes Risiko: Zahlen sich die KI-Rechenzentren (2026 rund 135–145 Mrd. Dollar Investitionen) nicht aus, bleibt der freie Cashflow niedrig oder wird 2027 sogar negativ, während Schulden und Milliardenstrafen aus Jugendschutz- und Datenschutzklagen dazukommen.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Umsatz Q3 2026: 64,6 Mrd. $ (+26 %), Preis pro Anzeige +14 %, 3,64 Mrd. tägliche Nutzer</li>
+<li>Free Cashflow Q3 2026: −2,1 Mrd. $ bei 34,9 Mrd. $ Investitionen; Capex-Plan 2026: 135–145 Mrd. $</li>
+<li>Free Cashflow letzte 4 Quartale (bis 30.09.2026): 25,1 Mrd. $ – 2024 waren es noch 52,1 Mrd. $</li>
+<li>Kapitalaufnahme Okt./Nov. 2026: 46 Mio. neue Aktien (~28,7 Mrd. $), 12,5 Mrd. $ Pflichtwandler, 15 Mrd. $ + 9 Mrd. € Anleihen</li>
+<li>Kurs 20.11.2026: 560,84 $ (≈ 511 €), −28 % vom Hoch 777,59 $ (24.09.2026); KGV rund 19</li>
+<li>Besitzer-Rendite (Owner Earnings, TTM): je nach Annahme zur Erhaltungsinvestition 2–8 %, vs. Welt-ETF 4,5 % und Bundesanleihe 3,35 %</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Jugendschutz-Vergleich: Meta nennt bis zu 18,59 Mrd. $, Medien und Generalstaatsanwälte rund 17 Mrd. $ (Teil hängt von YouTube/TikTok ab)</li>
+<li>Erhaltungsinvestitionen veröffentlicht Meta nicht – die Besitzer-Rendite schwankt je nach Annahme zwischen 2 und 8 %</li>
+<li>Marktanteile Werbung (Meta vs. Google) nur aus eMarketer-Prognosen, je nach Stand ca. 21–27 %</li>
+<li>Capex 2027 hat Meta noch nicht genannt; Analystenschätzungen liegen weit auseinander</li>
+<li>Hinweis zum Schnellcheck: Die Aktie ist seit dem Check vom 17.11. im breiten KI-Ausverkauf um gut 10 % gefallen, bleibt aber laut deiner Regel zu teuer; mittel und gut rechnen mit dem freien Cashflow von 2023–2025, weil die KI-Investitionen ihn gerade drücken. Die Zahlen fürs 4. Quartal und die Investitionspläne für 2027 kommen erst Ende Januar 2027.</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm">Meta: Ergebnis 3. Quartal 2026 (SEC 8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">Meta: Quartalsbericht 10-Q Q3 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta: Jahresbericht 10-K 2025</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm">Meta: Klasse-C-Aktie und Gründervereinbarung (8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm">Meta: Pflichtwandler und Forward-Aktienverkauf (8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm">Meta: USD-Anleihen November 2026 (8-K)</a></li>
+<li><a href="https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf">Meta: Transkript der Q3-Telefonkonferenz</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm">Meta: Proxy Statement 2026 (Stimmrechte, Vergütung)</a></li>
+<li><a href="https://www.bundesbank.de/resource/blob/964560/2f4b5cca2770b92ce97027fb87fa83a2/472B63F073F071307366337C94F8C870/2026-11-17-rendite-download.pdf">Bundesbank: Rendite Bundesanleihen 17.11.2026</a></li>
+<li><a href="https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb">MSCI World Factsheet (KGV)</a></li>
+<li><a href="https://www.npr.org/2026/08/26/nx-s1-5944781/meta-settlemet-child-safety-lawsuit">NPR: 17-Mrd.-$-Vergleich zum Jugendschutz</a></li>
+<li><a href="https://www.fool.com/investing/2026/10/22/why-meta-platforms-stock-took-a-hit-today/">Motley Fool: Warum die Aktie nach Q3 fiel</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></content:encoded>
+      <itunes:summary>Meta verdient mit Werbung so viel wie nie, steckt aber fast alles in KI-Rechenzentren: vorübergehende Delle oder dauerhafter Umbau auf Kosten der Aktionäre? Keine Anlageberatung.
+ Kapitel
+- 00:00 Einstieg
+- 02:01 Geschichte
+- 04:07 Geschäftsmodell und Produkte
+- 06:42 Kunden und Wechselkosten
+- 07:56 Zahlen
+- 11:15 Konkurrenz und Burggraben
+- 15:26 Zukunft, KI und Risiken
+- 18:40 Aktie und Bewertung
+- 22:17 Bull gegen Bear
+- 24:40 Score, innerer Wert und Kaufpreise
+- 27:22 Drei Fragen an dich
+- 28:15 Abschluss
+ Score und Kaufpreise (Stand 22.11.2026, Kurs 510,32 €)
+- 3M-Score 68/100 (Meaning/Moat/Management 7/8/5) – unter 70: laut Regel kein Watchlist-Vorschlag
+- Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 186,48 € (6 %) · mittel 421,23 € (10 %) · gut 566,98 € (14 %)
+- Zonen auf Basis mittel: Kaufzone bis 379,11 € · fair bis 463,35 € · darüber zu teuer → aktuell zu teuer
+- Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Meta ist mit Facebook, Instagram und WhatsApp der größte Werbekonzern der Welt mit über zehn Jahren sehr hoher Kapitalrendite, aber die riesigen KI-Investitionen, die Reality-Labs-Verluste und Zuckerbergs Stimmenmehrheit halten den Score unter 70.
+- Größtes Risiko: Zahlen sich die KI-Rechenzentren (2026 rund 135–145 Mrd. Dollar Investitionen) nicht aus, bleibt der freie Cashflow niedrig oder wird 2027 sogar negativ, während Schulden und Milliardenstrafen aus Jugendschutz- und Datenschutzklagen dazukommen.
+ Wichtige Zahlen
+- Umsatz Q3 2026: 64,6 Mrd. $ (+26 %), Preis pro Anzeige +14 %, 3,64 Mrd. tägliche Nutzer
+- Free Cashflow Q3 2026: −2,1 Mrd. $ bei 34,9 Mrd. $ Investitionen; Capex-Plan 2026: 135–145 Mrd. $
+- Free Cashflow letzte 4 Quartale (bis 30.09.2026): 25,1 Mrd. $ – 2024 waren es noch 52,1 Mrd. $
+- Kapitalaufnahme Okt./Nov. 2026: 46 Mio. neue Aktien (~28,7 Mrd. $), 12,5 Mrd. $ Pflichtwandler, 15 Mrd. $ + 9 Mrd. € Anleihen
+- Kurs 20.11.2026: 560,84 $ (≈ 511 €), −28 % vom Hoch 777,59 $ (24.09.2026); KGV rund 19
+- Besitzer-Rendite (Owner Earnings, TTM): je nach Annahme zur Erhaltungsinvestition 2–8 %, vs. Welt-ETF 4,5 % und Bundesanleihe 3,35 %
+ Unsicher bzw. widersprüchlich
+- Jugendschutz-Vergleich: Meta nennt bis zu 18,59 Mrd. $, Medien und Generalstaatsanwälte rund 17 Mrd. $ (Teil hängt von YouTube/TikTok ab)
+- Erhaltungsinvestitionen veröffentlicht Meta nicht – die Besitzer-Rendite schwankt je nach Annahme zwischen 2 und 8 %
+- Marktanteile Werbung (Meta vs. Google) nur aus eMarketer-Prognosen, je nach Stand ca. 21–27 %
+- Capex 2027 hat Meta noch nicht genannt; Analystenschätzungen liegen weit auseinander
+- Hinweis zum Schnellcheck: Die Aktie ist seit dem Check vom 17.11. im breiten KI-Ausverkauf um gut 10 % gefallen, bleibt aber laut deiner Regel zu teuer; mittel und gut rechnen mit dem freien Cashflow von 2023–2025, weil die KI-Investitionen ihn gerade drücken. Die Zahlen fürs 4. Quartal und die Investitionspläne für 2027 kommen erst Ende Januar 2027.
+ Quellen (Auswahl, alle Belege in recherche.md)
+- Meta: Ergebnis 3. Quartal 2026 (SEC 8-K) (https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm)
+- Meta: Quartalsbericht 10-Q Q3 2026 (https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm)
+- Meta: Jahresbericht 10-K 2025 (https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)
+- Meta: Klasse-C-Aktie und Gründervereinbarung (8-K) (https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm)
+- Meta: Pflichtwandler und Forward-Aktienverkauf (8-K) (https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm)
+- Meta: USD-Anleihen November 2026 (8-K) (https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm)
+- Meta: Transkript der Q3-Telefonkonferenz (https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-</itunes:summary>
+      <itunes:subtitle>Meta verdient mit Werbung so viel wie nie, steckt aber fast alles in KI-Rechenzentren: vorübergehende Delle oder dauerhafter Umbau auf Kosten der Aktionäre? Keine Anlageberatung.</itunes:subtitle>
+      <enclosure url="https://phillipherrmann.github.io/aktien-feed/folgen/meta-platforms.mp3" length="17350371" type="audio/mpeg"/>
+      <guid isPermaLink="false">klaus-aktien-podcast-meta-platforms-8f7c39b3</guid>
+      <pubDate>Sun, 22 Nov 2026 17:00:00 +0100</pubDate>
+      <itunes:duration>00:28:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://phillipherrmann.github.io/aktien-feed/cover.png"/>
+    </item>
+    <item>
+      <title>lululemon athletica – das Unternehmen verstehen</title>
+      <itunes:title>lululemon athletica – das Unternehmen verstehen</itunes:title>
+      <description><![CDATA[<p>lululemon hat 2026 die Hälfte seines Börsenwerts verloren: Hat die Marke nur eine Produktdelle, oder verliert sie ihren Status dauerhaft an Alo und Vuori? Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>01:38 Geschichte</li>
+<li>04:12 Geschäftsmodell und Produkte</li>
+<li>06:19 Kunden und Wechselkosten</li>
+<li>08:12 Zahlen</li>
+<li>11:13 Konkurrenz und Burggraben</li>
+<li>14:50 Zukunft, KI und Risiken</li>
+<li>18:45 Aktie und Bewertung</li>
+<li>22:02 Bull gegen Bear</li>
+<li>24:21 Score, innerer Wert und Kaufpreise</li>
+<li>26:51 Drei Fragen an dich</li>
+<li>27:39 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 15.11.2026, Kurs 95,59 €)</strong></p>
+<ul>
+<li>3M-Score <strong>60/100</strong> (Meaning/Moat/Management 7/6/5) – unter 70: laut Regel kein Watchlist-Vorschlag</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 91,37 € (1 %) · <strong>mittel 122,59 € (5 %)</strong> · gut 164,95 € (9 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>110,33 €</strong> · fair bis <strong>134,85 €</strong> · darüber zu teuer → aktuell <strong>Kaufzone</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Die Marke hat zehn Jahre lang außergewöhnlich hohe Renditen gebracht, doch 2026 verliert sie deutlich Marktanteile, Umsatz und Marge sinken, und eine neue Chefin muss die Wende erst beweisen.</li>
+<li>Größtes Risiko: Die Marke verliert in Nordamerika an Alo und Vuori: Gelingt der neuen CEO Heidi O'Neill keine Wende bei Produkten und Image, schrumpfen Umsatz und Gewinn weiter, und der frühere Burggraben ist dauerhaft schmaler.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Kurs 105,65 $ ≈ 95,61 € (13.11.2026): −50 % seit Jahresbeginn, −79 % vom Rekordhoch 511 $ (Dez. 2023)</li>
+<li>Umsatz GJ 2025: 11,1 Mrd. $ (+5 %); Prognose GJ 2026: 10,35–10,50 Mrd. $ (−5 bis −7 %)</li>
+<li>Vergleichsumsatz Amerika Q2 2026 (bis 02.08.): −12 %; Leggings rund −20 %</li>
+<li>Gewinn je Aktie: 13,26 $ (GJ 2025) → Prognose 2026 9,48–9,73 $ inkl. 0,86 $ einmaliger Zollrückerstattung</li>
+<li>Keine Finanzschulden, 1,39 Mrd. $ Kasse (02.08.2026); Aktienzahl seit GJ 2015 um rund 20 % gesunken</li>
+<li>Besitzer-Rendite (Owner Earnings/Börsenwert): rund 8,5–14 % nach, 12–19 % vor Steuern; Welt-ETF ≈ 4,5 %, Bund 3,38 %</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Zollerstattung je Aktie: Pressemitteilung 0,86 $, ein Call-Transkript 0,60 $</li>
+<li>Besitzer-Rendite hängt stark von Annahmen ab (Erhaltungsinvestitionen, fallender Gewinn 2026/27)</li>
+<li>Elliotts aktuelle Position unklar (nicht in den 13F); Burrys Kauf- und Verkaufskurse 2026 nur ungefähr bekannt</li>
+<li>Marktanteile und Mitgliederzahlen nur aus Sekundärquellen; Wilson-Anteil 8,6 % (SEC) vs. 4,27 % (LSEG, Dez. 2025)</li>
+<li>Hinweis zum Schnellcheck: Die Rechnung startet mit dem freien Cashflow des letzten vollen Geschäftsjahrs, weil der aktuelle Wert durch eine einmalige Zollerstattung geschönt ist. Die Zahlen zum dritten Quartal kommen erst am 10.12.2026, und der Score 60 liegt unter deiner 70er-Grenze.</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260802xex991.htm">Quartalsmitteilung Q2 2026 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm">Quartalsbericht 10-Q Q2 2026 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm">Geschäftsbericht 10-K 2025 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000070/lulu-20260421.htm">Arbeitsvertrag CEO Heidi O’Neill (SEC 8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000121390026061531/ea0292191-8k_lululemon.htm">Vereinbarung mit Gründer Chip Wilson (SEC 8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm">Neue Führungsriege Oktober 2026 (SEC 8-K)</a></li>
+<li><a href="https://www.zerohedge.com/markets/lululemon-crashes-after-another-brutal-guidance-cut-jefferies-flags-triple-whammy-quarter">Analystenreaktionen nach Q2 (ZeroHedge)</a></li>
+<li><a href="https://www.retaildive.com/news/lululemon-ceo-heidi-oneill-overhauls-c-suite-first-move/832434/">O’Neill baut die Führung um (Retail Dive)</a></li>
+<li><a href="https://retaildive.com/news/teen-spending-grows-trade-athletic-apparel-fashion-piper-sandler/833565">Teen-Umfrage Piper Sandler Herbst 2026 (Retail Dive)</a></li>
+<li><a href="https://www.investing.com/news/stock-market-news/michael-burry-buys-back-into-lululemon-adds-to-other-positions-5019715">Burry steigt wieder ein (Investing.com)</a></li>
+<li><a href="https://stockanalysis.com/stocks/lulu/statistics/">Bewertungskennzahlen LULU (stockanalysis)</a></li>
+<li><a href="https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb">MSCI World Factsheet</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></description>
+      <content:encoded><![CDATA[<p>lululemon hat 2026 die Hälfte seines Börsenwerts verloren: Hat die Marke nur eine Produktdelle, oder verliert sie ihren Status dauerhaft an Alo und Vuori? Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>01:38 Geschichte</li>
+<li>04:12 Geschäftsmodell und Produkte</li>
+<li>06:19 Kunden und Wechselkosten</li>
+<li>08:12 Zahlen</li>
+<li>11:13 Konkurrenz und Burggraben</li>
+<li>14:50 Zukunft, KI und Risiken</li>
+<li>18:45 Aktie und Bewertung</li>
+<li>22:02 Bull gegen Bear</li>
+<li>24:21 Score, innerer Wert und Kaufpreise</li>
+<li>26:51 Drei Fragen an dich</li>
+<li>27:39 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 15.11.2026, Kurs 95,59 €)</strong></p>
+<ul>
+<li>3M-Score <strong>60/100</strong> (Meaning/Moat/Management 7/6/5) – unter 70: laut Regel kein Watchlist-Vorschlag</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 91,37 € (1 %) · <strong>mittel 122,59 € (5 %)</strong> · gut 164,95 € (9 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>110,33 €</strong> · fair bis <strong>134,85 €</strong> · darüber zu teuer → aktuell <strong>Kaufzone</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Die Marke hat zehn Jahre lang außergewöhnlich hohe Renditen gebracht, doch 2026 verliert sie deutlich Marktanteile, Umsatz und Marge sinken, und eine neue Chefin muss die Wende erst beweisen.</li>
+<li>Größtes Risiko: Die Marke verliert in Nordamerika an Alo und Vuori: Gelingt der neuen CEO Heidi O'Neill keine Wende bei Produkten und Image, schrumpfen Umsatz und Gewinn weiter, und der frühere Burggraben ist dauerhaft schmaler.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Kurs 105,65 $ ≈ 95,61 € (13.11.2026): −50 % seit Jahresbeginn, −79 % vom Rekordhoch 511 $ (Dez. 2023)</li>
+<li>Umsatz GJ 2025: 11,1 Mrd. $ (+5 %); Prognose GJ 2026: 10,35–10,50 Mrd. $ (−5 bis −7 %)</li>
+<li>Vergleichsumsatz Amerika Q2 2026 (bis 02.08.): −12 %; Leggings rund −20 %</li>
+<li>Gewinn je Aktie: 13,26 $ (GJ 2025) → Prognose 2026 9,48–9,73 $ inkl. 0,86 $ einmaliger Zollrückerstattung</li>
+<li>Keine Finanzschulden, 1,39 Mrd. $ Kasse (02.08.2026); Aktienzahl seit GJ 2015 um rund 20 % gesunken</li>
+<li>Besitzer-Rendite (Owner Earnings/Börsenwert): rund 8,5–14 % nach, 12–19 % vor Steuern; Welt-ETF ≈ 4,5 %, Bund 3,38 %</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Zollerstattung je Aktie: Pressemitteilung 0,86 $, ein Call-Transkript 0,60 $</li>
+<li>Besitzer-Rendite hängt stark von Annahmen ab (Erhaltungsinvestitionen, fallender Gewinn 2026/27)</li>
+<li>Elliotts aktuelle Position unklar (nicht in den 13F); Burrys Kauf- und Verkaufskurse 2026 nur ungefähr bekannt</li>
+<li>Marktanteile und Mitgliederzahlen nur aus Sekundärquellen; Wilson-Anteil 8,6 % (SEC) vs. 4,27 % (LSEG, Dez. 2025)</li>
+<li>Hinweis zum Schnellcheck: Die Rechnung startet mit dem freien Cashflow des letzten vollen Geschäftsjahrs, weil der aktuelle Wert durch eine einmalige Zollerstattung geschönt ist. Die Zahlen zum dritten Quartal kommen erst am 10.12.2026, und der Score 60 liegt unter deiner 70er-Grenze.</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260802xex991.htm">Quartalsmitteilung Q2 2026 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm">Quartalsbericht 10-Q Q2 2026 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm">Geschäftsbericht 10-K 2025 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000070/lulu-20260421.htm">Arbeitsvertrag CEO Heidi O’Neill (SEC 8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000121390026061531/ea0292191-8k_lululemon.htm">Vereinbarung mit Gründer Chip Wilson (SEC 8-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm">Neue Führungsriege Oktober 2026 (SEC 8-K)</a></li>
+<li><a href="https://www.zerohedge.com/markets/lululemon-crashes-after-another-brutal-guidance-cut-jefferies-flags-triple-whammy-quarter">Analystenreaktionen nach Q2 (ZeroHedge)</a></li>
+<li><a href="https://www.retaildive.com/news/lululemon-ceo-heidi-oneill-overhauls-c-suite-first-move/832434/">O’Neill baut die Führung um (Retail Dive)</a></li>
+<li><a href="https://retaildive.com/news/teen-spending-grows-trade-athletic-apparel-fashion-piper-sandler/833565">Teen-Umfrage Piper Sandler Herbst 2026 (Retail Dive)</a></li>
+<li><a href="https://www.investing.com/news/stock-market-news/michael-burry-buys-back-into-lululemon-adds-to-other-positions-5019715">Burry steigt wieder ein (Investing.com)</a></li>
+<li><a href="https://stockanalysis.com/stocks/lulu/statistics/">Bewertungskennzahlen LULU (stockanalysis)</a></li>
+<li><a href="https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb">MSCI World Factsheet</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></content:encoded>
+      <itunes:summary>lululemon hat 2026 die Hälfte seines Börsenwerts verloren: Hat die Marke nur eine Produktdelle, oder verliert sie ihren Status dauerhaft an Alo und Vuori? Keine Anlageberatung.
+ Kapitel
+- 00:00 Einstieg
+- 01:38 Geschichte
+- 04:12 Geschäftsmodell und Produkte
+- 06:19 Kunden und Wechselkosten
+- 08:12 Zahlen
+- 11:13 Konkurrenz und Burggraben
+- 14:50 Zukunft, KI und Risiken
+- 18:45 Aktie und Bewertung
+- 22:02 Bull gegen Bear
+- 24:21 Score, innerer Wert und Kaufpreise
+- 26:51 Drei Fragen an dich
+- 27:39 Abschluss
+ Score und Kaufpreise (Stand 15.11.2026, Kurs 95,59 €)
+- 3M-Score 60/100 (Meaning/Moat/Management 7/6/5) – unter 70: laut Regel kein Watchlist-Vorschlag
+- Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 91,37 € (1 %) · mittel 122,59 € (5 %) · gut 164,95 € (9 %)
+- Zonen auf Basis mittel: Kaufzone bis 110,33 € · fair bis 134,85 € · darüber zu teuer → aktuell Kaufzone
+- Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Die Marke hat zehn Jahre lang außergewöhnlich hohe Renditen gebracht, doch 2026 verliert sie deutlich Marktanteile, Umsatz und Marge sinken, und eine neue Chefin muss die Wende erst beweisen.
+- Größtes Risiko: Die Marke verliert in Nordamerika an Alo und Vuori: Gelingt der neuen CEO Heidi O&#x27;Neill keine Wende bei Produkten und Image, schrumpfen Umsatz und Gewinn weiter, und der frühere Burggraben ist dauerhaft schmaler.
+ Wichtige Zahlen
+- Kurs 105,65 $ ≈ 95,61 € (13.11.2026): −50 % seit Jahresbeginn, −79 % vom Rekordhoch 511 $ (Dez. 2023)
+- Umsatz GJ 2025: 11,1 Mrd. $ (+5 %); Prognose GJ 2026: 10,35–10,50 Mrd. $ (−5 bis −7 %)
+- Vergleichsumsatz Amerika Q2 2026 (bis 02.08.): −12 %; Leggings rund −20 %
+- Gewinn je Aktie: 13,26 $ (GJ 2025) → Prognose 2026 9,48–9,73 $ inkl. 0,86 $ einmaliger Zollrückerstattung
+- Keine Finanzschulden, 1,39 Mrd. $ Kasse (02.08.2026); Aktienzahl seit GJ 2015 um rund 20 % gesunken
+- Besitzer-Rendite (Owner Earnings/Börsenwert): rund 8,5–14 % nach, 12–19 % vor Steuern; Welt-ETF ≈ 4,5 %, Bund 3,38 %
+ Unsicher bzw. widersprüchlich
+- Zollerstattung je Aktie: Pressemitteilung 0,86 $, ein Call-Transkript 0,60 $
+- Besitzer-Rendite hängt stark von Annahmen ab (Erhaltungsinvestitionen, fallender Gewinn 2026/27)
+- Elliotts aktuelle Position unklar (nicht in den 13F); Burrys Kauf- und Verkaufskurse 2026 nur ungefähr bekannt
+- Marktanteile und Mitgliederzahlen nur aus Sekundärquellen; Wilson-Anteil 8,6 % (SEC) vs. 4,27 % (LSEG, Dez. 2025)
+- Hinweis zum Schnellcheck: Die Rechnung startet mit dem freien Cashflow des letzten vollen Geschäftsjahrs, weil der aktuelle Wert durch eine einmalige Zollerstattung geschönt ist. Die Zahlen zum dritten Quartal kommen erst am 10.12.2026, und der Score 60 liegt unter deiner 70er-Grenze.
+ Quellen (Auswahl, alle Belege in recherche.md)
+- Quartalsmitteilung Q2 2026 (SEC) (https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260802xex991.htm)
+- Quartalsbericht 10-Q Q2 2026 (SEC) (https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm)
+- Geschäftsbericht 10-K 2025 (SEC) (https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm)
+- Arbeitsvertrag CEO Heidi O’Neill (SEC 8-K) (https://www.sec.gov/Archives/edgar/data/1397187/000139718726000070/lulu-20260421.htm)
+- Vereinbarung mit Gründer Chip Wilson (SEC 8-K) (https://www.sec.gov/Archives/edgar/data/1397187/000121390026061531/ea0292191-8k_lululemon.htm)
+- Neue Führungsriege Oktober 2026 (SEC 8-K) (https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm)
+- Analystenreaktionen nach Q2 (ZeroHedge) (https://www.zerohedge.com/markets/lululemon-crashes-after-another-brutal-guidance-cut-jefferies-flags-triple-whammy-quarter)
+- O’Neill baut die Führung um (Retail Dive) (https://www.retaildive.com/news/lululemon-ceo-heidi-oneill-overhauls-c-suite-first-move/832434/)
+- Teen-Umfrage Piper Sandler Herbst 2026 (</itunes:summary>
+      <itunes:subtitle>lululemon hat 2026 die Hälfte seines Börsenwerts verloren: Hat die Marke nur eine Produktdelle, oder verliert sie ihren Status dauerhaft an Alo und Vuori? Keine Anlageberatung.</itunes:subtitle>
+      <enclosure url="https://phillipherrmann.github.io/aktien-feed/folgen/lululemon-athletica.mp3" length="16975258" type="audio/mpeg"/>
+      <guid isPermaLink="false">klaus-aktien-podcast-lululemon-athletica-8045ae08</guid>
+      <pubDate>Sun, 15 Nov 2026 17:00:00 +0100</pubDate>
+      <itunes:duration>00:28:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://phillipherrmann.github.io/aktien-feed/cover.png"/>
+    </item>
+    <item>
+      <title>ServiceNow – das Unternehmen verstehen</title>
+      <itunes:title>ServiceNow – das Unternehmen verstehen</itunes:title>
+      <description><![CDATA[<p>Lena und Jonas erklären ServiceNow, die unsichtbare Steuerzentrale vieler Konzerne, und fragen, ob KI-Agenten das Lizenzmodell bedrohen und warum die Aktie trotz guter Zahlen abstürzte. Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>01:09 Geschichte</li>
+<li>03:36 Geschäftsmodell und Produkte</li>
+<li>06:52 Kunden und Wechselkosten</li>
+<li>09:24 Zahlen</li>
+<li>12:38 Konkurrenz und Burggraben</li>
+<li>15:25 Zukunft, KI und Risiken</li>
+<li>18:56 Aktie und Bewertung</li>
+<li>22:12 Bull gegen Bear</li>
+<li>24:01 Score, innerer Wert und Kaufpreise</li>
+<li>27:21 Drei Fragen an dich</li>
+<li>28:30 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 08.11.2026, Kurs 91,33 €)</strong></p>
+<ul>
+<li>3M-Score <strong>67/100</strong> (Meaning/Moat/Management 7/7/6) – unter 70: laut Regel kein Watchlist-Vorschlag</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 87,13 € (8 %) · <strong>mittel 146,55 € (15 %)</strong> · gut 182,88 € (18 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>131,89 €</strong> · fair bis <strong>161,20 €</strong> · darüber zu teuer → aktuell <strong>Kaufzone</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Q3 war operativ stark (Abo-Umsatz +21 %, Verlängerungsquote 98 %, Prognose angehoben), aber die schwächere Auftragsprognose für Q4, die kreditfinanzierte Armis-Übernahme und die hohe Aktienvergütung halten den Score bei 67.</li>
+<li>Größtes Risiko: KI-Agenten könnten die Zahl der Nutzerlizenzen bei Kunden senken; die Verlangsamung des Auftragsbestands im Q4 (18,5 % statt rund 21 %) ist das erste Signal, das der Q4-Bericht am 27.01.2027 bestätigen oder entkräften muss.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Abo-Umsatz Q3 2026: 3,99 Mrd. USD (+21 %), Umsatz 4,11 Mrd. USD (+20,5 %)</li>
+<li>Verlängerungsquote: 98 % (2023–2025 und Jan.–Sep. 2026)</li>
+<li>Auftragsbestand RPO 30.09.2026: 29,7 Mrd. USD (+22 %); cRPO-Prognose Q4 2026 nur +18,5 %</li>
+<li>Free Cashflow 12 Monate bis 30.09.2026: ca. 5,15 Mrd. USD (33 % Marge), davon ca. 45 % durch Aktienvergütung aufgezehrt</li>
+<li>Aktie: −27 % am 29.10.2026, schlechtester Tag der Firmengeschichte; Kurs 06.11.2026 101,97 USD ≈ 90,82 €</li>
+<li>Bewertung 06.11.2026: Kurs/Umsatz ca. 6,9, EV/FCF ca. 21 – niedrigster Stand seit mindestens 2019</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>RPO Q3 2026: CEO-Zitat nennt 30 Mrd. USD/+23 %, die Tabelle 29,7 Mrd. USD/+22 %</li>
+<li>ITSM-Marktanteil je nach Studie ca. 28 %, 44 % (2024) oder 51 % (2019)</li>
+<li>Wie stark KI-Agenten das Sitzgeschäft schon schmälern, ist nicht messbar: ServiceNow veröffentlicht keine Sitz- und Verbrauchsumsätze</li>
+<li>Kurssturz nach Q3 je nach Messzeitpunkt mit −18 %, −20 % oder −27 % berichtet</li>
+<li>Hinweis zum Schnellcheck: Die Aktie ist nach den Q3-Zahlen vom 28.10. um rund ein Drittel gefallen; Q3 ist in den Werten enthalten, die Aktienvergütung (etwa die Hälfte des freien Cashflows) ist wie bisher nicht abgezogen. Score 67 liegt unter 70, die Kaufpreise sind trotzdem gerechnet.</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26.htm">Quartalsbericht Q3 2026 (Pressemitteilung, SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">Quartalsbericht 10-Q Q3 2026 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm">Jahresbericht 10-K 2025 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000072/erq2fy26.htm">Quartalsbericht Q2 2026 mit Zielen für 2030 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000005/erq4fy25.htm">Jahreszahlen 2025 und Rückkaufprogramm (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm">Proxy 2026: Vergütung und Insiderbesitz (SEC)</a></li>
+<li><a href="https://www.investing.com/news/transcripts/earnings-call-transcript-servicenow-q3-2026-revenue-beats-shares-sink-after-hours-93CH-4981127">Transkript der Telefonkonferenz Q3 2026 (Investing.com)</a></li>
+<li><a href="https://www.tipranks.com/news/servicenow-stock-plunges-18-despite-another-beat-and-raise-quarter">Kurssturz nach Q3 trotz Zahlen über Plan (TipRanks)</a></li>
+<li><a href="https://www.salesforceben.com/servicenow-lays-off-more-staff-after-q3-earnings-fail-to-impress-wall-street/">Entlassungen nach den Q3-Zahlen (Salesforce Ben)</a></li>
+<li><a href="https://www.appsruntheworld.com/top-10-it-service-management-software-vendors-and-market-forecast/">Marktanteile im IT-Service-Management (Apps Run The World)</a></li>
+<li><a href="https://www.tikr.com/blog/servicenow-stock-is-down-36-in-2026-is-the-market-making-a-category-error-on-ai">KI-Debatte: Irrtum des Marktes? (TIKR)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ServiceNow">Firmengeschichte (Wikipedia)</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></description>
+      <content:encoded><![CDATA[<p>Lena und Jonas erklären ServiceNow, die unsichtbare Steuerzentrale vieler Konzerne, und fragen, ob KI-Agenten das Lizenzmodell bedrohen und warum die Aktie trotz guter Zahlen abstürzte. Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>01:09 Geschichte</li>
+<li>03:36 Geschäftsmodell und Produkte</li>
+<li>06:52 Kunden und Wechselkosten</li>
+<li>09:24 Zahlen</li>
+<li>12:38 Konkurrenz und Burggraben</li>
+<li>15:25 Zukunft, KI und Risiken</li>
+<li>18:56 Aktie und Bewertung</li>
+<li>22:12 Bull gegen Bear</li>
+<li>24:01 Score, innerer Wert und Kaufpreise</li>
+<li>27:21 Drei Fragen an dich</li>
+<li>28:30 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 08.11.2026, Kurs 91,33 €)</strong></p>
+<ul>
+<li>3M-Score <strong>67/100</strong> (Meaning/Moat/Management 7/7/6) – unter 70: laut Regel kein Watchlist-Vorschlag</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 87,13 € (8 %) · <strong>mittel 146,55 € (15 %)</strong> · gut 182,88 € (18 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>131,89 €</strong> · fair bis <strong>161,20 €</strong> · darüber zu teuer → aktuell <strong>Kaufzone</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Q3 war operativ stark (Abo-Umsatz +21 %, Verlängerungsquote 98 %, Prognose angehoben), aber die schwächere Auftragsprognose für Q4, die kreditfinanzierte Armis-Übernahme und die hohe Aktienvergütung halten den Score bei 67.</li>
+<li>Größtes Risiko: KI-Agenten könnten die Zahl der Nutzerlizenzen bei Kunden senken; die Verlangsamung des Auftragsbestands im Q4 (18,5 % statt rund 21 %) ist das erste Signal, das der Q4-Bericht am 27.01.2027 bestätigen oder entkräften muss.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Abo-Umsatz Q3 2026: 3,99 Mrd. USD (+21 %), Umsatz 4,11 Mrd. USD (+20,5 %)</li>
+<li>Verlängerungsquote: 98 % (2023–2025 und Jan.–Sep. 2026)</li>
+<li>Auftragsbestand RPO 30.09.2026: 29,7 Mrd. USD (+22 %); cRPO-Prognose Q4 2026 nur +18,5 %</li>
+<li>Free Cashflow 12 Monate bis 30.09.2026: ca. 5,15 Mrd. USD (33 % Marge), davon ca. 45 % durch Aktienvergütung aufgezehrt</li>
+<li>Aktie: −27 % am 29.10.2026, schlechtester Tag der Firmengeschichte; Kurs 06.11.2026 101,97 USD ≈ 90,82 €</li>
+<li>Bewertung 06.11.2026: Kurs/Umsatz ca. 6,9, EV/FCF ca. 21 – niedrigster Stand seit mindestens 2019</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>RPO Q3 2026: CEO-Zitat nennt 30 Mrd. USD/+23 %, die Tabelle 29,7 Mrd. USD/+22 %</li>
+<li>ITSM-Marktanteil je nach Studie ca. 28 %, 44 % (2024) oder 51 % (2019)</li>
+<li>Wie stark KI-Agenten das Sitzgeschäft schon schmälern, ist nicht messbar: ServiceNow veröffentlicht keine Sitz- und Verbrauchsumsätze</li>
+<li>Kurssturz nach Q3 je nach Messzeitpunkt mit −18 %, −20 % oder −27 % berichtet</li>
+<li>Hinweis zum Schnellcheck: Die Aktie ist nach den Q3-Zahlen vom 28.10. um rund ein Drittel gefallen; Q3 ist in den Werten enthalten, die Aktienvergütung (etwa die Hälfte des freien Cashflows) ist wie bisher nicht abgezogen. Score 67 liegt unter 70, die Kaufpreise sind trotzdem gerechnet.</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26.htm">Quartalsbericht Q3 2026 (Pressemitteilung, SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">Quartalsbericht 10-Q Q3 2026 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm">Jahresbericht 10-K 2025 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000072/erq2fy26.htm">Quartalsbericht Q2 2026 mit Zielen für 2030 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000005/erq4fy25.htm">Jahreszahlen 2025 und Rückkaufprogramm (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm">Proxy 2026: Vergütung und Insiderbesitz (SEC)</a></li>
+<li><a href="https://www.investing.com/news/transcripts/earnings-call-transcript-servicenow-q3-2026-revenue-beats-shares-sink-after-hours-93CH-4981127">Transkript der Telefonkonferenz Q3 2026 (Investing.com)</a></li>
+<li><a href="https://www.tipranks.com/news/servicenow-stock-plunges-18-despite-another-beat-and-raise-quarter">Kurssturz nach Q3 trotz Zahlen über Plan (TipRanks)</a></li>
+<li><a href="https://www.salesforceben.com/servicenow-lays-off-more-staff-after-q3-earnings-fail-to-impress-wall-street/">Entlassungen nach den Q3-Zahlen (Salesforce Ben)</a></li>
+<li><a href="https://www.appsruntheworld.com/top-10-it-service-management-software-vendors-and-market-forecast/">Marktanteile im IT-Service-Management (Apps Run The World)</a></li>
+<li><a href="https://www.tikr.com/blog/servicenow-stock-is-down-36-in-2026-is-the-market-making-a-category-error-on-ai">KI-Debatte: Irrtum des Marktes? (TIKR)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ServiceNow">Firmengeschichte (Wikipedia)</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></content:encoded>
+      <itunes:summary>Lena und Jonas erklären ServiceNow, die unsichtbare Steuerzentrale vieler Konzerne, und fragen, ob KI-Agenten das Lizenzmodell bedrohen und warum die Aktie trotz guter Zahlen abstürzte. Keine Anlageberatung.
+ Kapitel
+- 00:00 Einstieg
+- 01:09 Geschichte
+- 03:36 Geschäftsmodell und Produkte
+- 06:52 Kunden und Wechselkosten
+- 09:24 Zahlen
+- 12:38 Konkurrenz und Burggraben
+- 15:25 Zukunft, KI und Risiken
+- 18:56 Aktie und Bewertung
+- 22:12 Bull gegen Bear
+- 24:01 Score, innerer Wert und Kaufpreise
+- 27:21 Drei Fragen an dich
+- 28:30 Abschluss
+ Score und Kaufpreise (Stand 08.11.2026, Kurs 91,33 €)
+- 3M-Score 67/100 (Meaning/Moat/Management 7/7/6) – unter 70: laut Regel kein Watchlist-Vorschlag
+- Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 87,13 € (8 %) · mittel 146,55 € (15 %) · gut 182,88 € (18 %)
+- Zonen auf Basis mittel: Kaufzone bis 131,89 € · fair bis 161,20 € · darüber zu teuer → aktuell Kaufzone
+- Kurzurteil (Schnellcheck): Gut mit Einschränkungen (gelb): Q3 war operativ stark (Abo-Umsatz +21 %, Verlängerungsquote 98 %, Prognose angehoben), aber die schwächere Auftragsprognose für Q4, die kreditfinanzierte Armis-Übernahme und die hohe Aktienvergütung halten den Score bei 67.
+- Größtes Risiko: KI-Agenten könnten die Zahl der Nutzerlizenzen bei Kunden senken; die Verlangsamung des Auftragsbestands im Q4 (18,5 % statt rund 21 %) ist das erste Signal, das der Q4-Bericht am 27.01.2027 bestätigen oder entkräften muss.
+ Wichtige Zahlen
+- Abo-Umsatz Q3 2026: 3,99 Mrd. USD (+21 %), Umsatz 4,11 Mrd. USD (+20,5 %)
+- Verlängerungsquote: 98 % (2023–2025 und Jan.–Sep. 2026)
+- Auftragsbestand RPO 30.09.2026: 29,7 Mrd. USD (+22 %); cRPO-Prognose Q4 2026 nur +18,5 %
+- Free Cashflow 12 Monate bis 30.09.2026: ca. 5,15 Mrd. USD (33 % Marge), davon ca. 45 % durch Aktienvergütung aufgezehrt
+- Aktie: −27 % am 29.10.2026, schlechtester Tag der Firmengeschichte; Kurs 06.11.2026 101,97 USD ≈ 90,82 €
+- Bewertung 06.11.2026: Kurs/Umsatz ca. 6,9, EV/FCF ca. 21 – niedrigster Stand seit mindestens 2019
+ Unsicher bzw. widersprüchlich
+- RPO Q3 2026: CEO-Zitat nennt 30 Mrd. USD/+23 %, die Tabelle 29,7 Mrd. USD/+22 %
+- ITSM-Marktanteil je nach Studie ca. 28 %, 44 % (2024) oder 51 % (2019)
+- Wie stark KI-Agenten das Sitzgeschäft schon schmälern, ist nicht messbar: ServiceNow veröffentlicht keine Sitz- und Verbrauchsumsätze
+- Kurssturz nach Q3 je nach Messzeitpunkt mit −18 %, −20 % oder −27 % berichtet
+- Hinweis zum Schnellcheck: Die Aktie ist nach den Q3-Zahlen vom 28.10. um rund ein Drittel gefallen; Q3 ist in den Werten enthalten, die Aktienvergütung (etwa die Hälfte des freien Cashflows) ist wie bisher nicht abgezogen. Score 67 liegt unter 70, die Kaufpreise sind trotzdem gerechnet.
+ Quellen (Auswahl, alle Belege in recherche.md)
+- Quartalsbericht Q3 2026 (Pressemitteilung, SEC) (https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26.htm)
+- Quartalsbericht 10-Q Q3 2026 (SEC) (https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm)
+- Jahresbericht 10-K 2025 (SEC) (https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm)
+- Quartalsbericht Q2 2026 mit Zielen für 2030 (SEC) (https://www.sec.gov/Archives/edgar/data/1373715/000137371526000072/erq2fy26.htm)
+- Jahreszahlen 2025 und Rückkaufprogramm (SEC) (https://www.sec.gov/Archives/edgar/data/1373715/000137371526000005/erq4fy25.htm)
+- Proxy 2026: Vergütung und Insiderbesitz (SEC) (https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm)
+- Transkript der Telefonkonferenz Q3 2026 (Investing.com) (https://www.investing.com/news/transcripts/earnings-call-transcript-servicenow-q3-2026-revenue-beats-shares-sink-after-hours-93CH-4981127)
+- Kurssturz nach Q3 trotz Zahlen über Plan (TipRanks) (https://www.tipranks.com/news/servicenow-stock-plunges-18-despite-another-beat-and-raise-quarter)
+- Entlassungen </itunes:summary>
+      <itunes:subtitle>Lena und Jonas erklären ServiceNow, die unsichtbare Steuerzentrale vieler Konzerne, und fragen, ob KI-Agenten das Lizenzmodell bedrohen und warum die Aktie trotz guter Zahlen abstürzte. Keine Anlageberatung.</itunes:subtitle>
+      <enclosure url="https://phillipherrmann.github.io/aktien-feed/folgen/servicenow.mp3" length="17444408" type="audio/mpeg"/>
+      <guid isPermaLink="false">klaus-aktien-podcast-servicenow-aa642055</guid>
+      <pubDate>Sun, 08 Nov 2026 17:00:00 +0100</pubDate>
+      <itunes:duration>00:29:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://phillipherrmann.github.io/aktien-feed/cover.png"/>
+    </item>
+    <item>
+      <title>SAP – das Unternehmen verstehen</title>
+      <itunes:title>SAP – das Unternehmen verstehen</itunes:title>
+      <description><![CDATA[<p>Lena und Jonas nehmen SAP auseinander: von fünf Ex-IBMlern 1972 bis zur Cloud- und KI-Wette 2026, mit Zahlen, Burggraben, Risiken und Kaufpreisen nach deinen Regeln. Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>00:51 Geschichte</li>
+<li>03:39 Geschäftsmodell und Produkte</li>
+<li>07:19 Kunden und Wechselkosten</li>
+<li>08:38 Zahlen</li>
+<li>12:30 Konkurrenz und Burggraben</li>
+<li>15:47 Zukunft, KI und Risiken</li>
+<li>20:08 Aktie und Bewertung</li>
+<li>22:22 Bull gegen Bear</li>
+<li>23:55 Score, innerer Wert und Kaufpreise</li>
+<li>27:11 Drei Fragen an dich</li>
+<li>28:02 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 03.11.2026, Kurs 206,65 €)</strong></p>
+<ul>
+<li>3M-Score <strong>67/100</strong> (Meaning 7, Moat 7, Management 6): unter 70, laut Regel nicht Watchlist-fähig</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %, Start-FCF 9,18 Mrd €): schlecht 144,73 € (6 %) · <strong>mittel 180,83 € (9 %)</strong> · gut 243,44 € (13 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>162,75 €</strong> · fair bis <strong>198,91 €</strong> · darüber zu teuer → aktuell <strong>zu teuer</strong></li>
+<li>Kurzurteil: Gut mit Einschränkungen (gelb) – echter Burggraben durch hohe Wechselkosten, stark wachsendes Cloud-ERP (+28 %) und steigende Marge, aber nur ~6 % Umsatzwachstum p. a. über 10 Jahre und ein Management mit wenig eigenem Aktienbesitz.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Umsatz TTM bis 30.09.2026 rund 39,4 Mrd €, Q3 2026 10,27 Mrd € (+13 %), Cloud +26 %, Cloud-ERP-Suite +29 %</li>
+<li>Current Cloud Backlog 24,1 Mrd € (+26 % währungsbereinigt), Total Cloud Backlog Ende 2025 77,3 Mrd €</li>
+<li>Free Cashflow 2025 8,24 Mrd €, Ziel 2026 rund 10 Mrd €; Rückkauf bis 10 Mrd € bis Ende 2027; Dividende 2,50 €</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Kundenzahl (335.000 bis über 400.000), ERP-Marktanteile (Gartner hinter Bezahlschranke), FCF TTM 9,0 vs. 9,2 Mrd € je nach Definition, Forward-KGV 24 bis 26 je nach Quelle</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001000184/000110465926118617/tm2628113d1_ex99-1.htm">SAP Quartalsmitteilung Q3 2026 (SEC 6-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001000184/000110465926087251/tm2621275d1_ex99-1.htm">SAP Quartalsmitteilung Q2 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1000184/000110465926009465/tm264433d1_ex99-1.htm">SAP Q4/Gesamtjahr 2025</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/sap-20251231x20f.htm">SAP Form 20-F 2025</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1000184/000110465925006886/tm254685d1_ex99-1.htm">Q4/Gesamtjahr 2024 (Restrukturierung)</a></li>
+<li><a href="https://stockanalysis.com/quote/etr/SAP/statistics/">Kennzahlen und Bewertung (stockanalysis)</a></li>
+<li><a href="https://www.appsruntheworld.com/oracle-on-track-to-lead-both-cloud-erp-and-total-erp/">ERP-Marktanteile (Apps Run The World)</a></li>
+<li><a href="https://www.computerweekly.com/news/366645803/European-Commission-accepts-SAPs-on-premise-ERP-commitment">EU-Kartellverfahren Wartung (Computer Weekly)</a></li>
+<li><a href="https://euronews.com/business/2026/02/14/software-sector-selloff-which-european-companies-are-hit">Software-Ausverkauf 2026 (Euronews)</a></li>
+<li><a href="https://www.theregister.com/2026/02/27/dsag_ecc_sap/">ECC-Fristen und DSAG-Umfrage (The Register)</a></li>
+<li><a href="https://www.bain.com/insights/sap-sapphire-2026-erp-moves-beyond-transactions-to-orchestration/">KI und ERP (Bain zu Sapphire 2026)</a></li>
+<li><a href="https://www.morningstar.com/company-reports/1233836-saps-switching-costs-are-vulnerable-amid-cloud-transition">Moat-Einschätzung (Morningstar, 2024)</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></description>
+      <content:encoded><![CDATA[<p>Lena und Jonas nehmen SAP auseinander: von fünf Ex-IBMlern 1972 bis zur Cloud- und KI-Wette 2026, mit Zahlen, Burggraben, Risiken und Kaufpreisen nach deinen Regeln. Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>00:51 Geschichte</li>
+<li>03:39 Geschäftsmodell und Produkte</li>
+<li>07:19 Kunden und Wechselkosten</li>
+<li>08:38 Zahlen</li>
+<li>12:30 Konkurrenz und Burggraben</li>
+<li>15:47 Zukunft, KI und Risiken</li>
+<li>20:08 Aktie und Bewertung</li>
+<li>22:22 Bull gegen Bear</li>
+<li>23:55 Score, innerer Wert und Kaufpreise</li>
+<li>27:11 Drei Fragen an dich</li>
+<li>28:02 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 03.11.2026, Kurs 206,65 €)</strong></p>
+<ul>
+<li>3M-Score <strong>67/100</strong> (Meaning 7, Moat 7, Management 6): unter 70, laut Regel nicht Watchlist-fähig</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %, Start-FCF 9,18 Mrd €): schlecht 144,73 € (6 %) · <strong>mittel 180,83 € (9 %)</strong> · gut 243,44 € (13 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>162,75 €</strong> · fair bis <strong>198,91 €</strong> · darüber zu teuer → aktuell <strong>zu teuer</strong></li>
+<li>Kurzurteil: Gut mit Einschränkungen (gelb) – echter Burggraben durch hohe Wechselkosten, stark wachsendes Cloud-ERP (+28 %) und steigende Marge, aber nur ~6 % Umsatzwachstum p. a. über 10 Jahre und ein Management mit wenig eigenem Aktienbesitz.</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Umsatz TTM bis 30.09.2026 rund 39,4 Mrd €, Q3 2026 10,27 Mrd € (+13 %), Cloud +26 %, Cloud-ERP-Suite +29 %</li>
+<li>Current Cloud Backlog 24,1 Mrd € (+26 % währungsbereinigt), Total Cloud Backlog Ende 2025 77,3 Mrd €</li>
+<li>Free Cashflow 2025 8,24 Mrd €, Ziel 2026 rund 10 Mrd €; Rückkauf bis 10 Mrd € bis Ende 2027; Dividende 2,50 €</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Kundenzahl (335.000 bis über 400.000), ERP-Marktanteile (Gartner hinter Bezahlschranke), FCF TTM 9,0 vs. 9,2 Mrd € je nach Definition, Forward-KGV 24 bis 26 je nach Quelle</li>
+</ul>
+<p><strong>Quellen (Auswahl, alle Belege in recherche.md)</strong></p>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001000184/000110465926118617/tm2628113d1_ex99-1.htm">SAP Quartalsmitteilung Q3 2026 (SEC 6-K)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001000184/000110465926087251/tm2621275d1_ex99-1.htm">SAP Quartalsmitteilung Q2 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1000184/000110465926009465/tm264433d1_ex99-1.htm">SAP Q4/Gesamtjahr 2025</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/sap-20251231x20f.htm">SAP Form 20-F 2025</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1000184/000110465925006886/tm254685d1_ex99-1.htm">Q4/Gesamtjahr 2024 (Restrukturierung)</a></li>
+<li><a href="https://stockanalysis.com/quote/etr/SAP/statistics/">Kennzahlen und Bewertung (stockanalysis)</a></li>
+<li><a href="https://www.appsruntheworld.com/oracle-on-track-to-lead-both-cloud-erp-and-total-erp/">ERP-Marktanteile (Apps Run The World)</a></li>
+<li><a href="https://www.computerweekly.com/news/366645803/European-Commission-accepts-SAPs-on-premise-ERP-commitment">EU-Kartellverfahren Wartung (Computer Weekly)</a></li>
+<li><a href="https://euronews.com/business/2026/02/14/software-sector-selloff-which-european-companies-are-hit">Software-Ausverkauf 2026 (Euronews)</a></li>
+<li><a href="https://www.theregister.com/2026/02/27/dsag_ecc_sap/">ECC-Fristen und DSAG-Umfrage (The Register)</a></li>
+<li><a href="https://www.bain.com/insights/sap-sapphire-2026-erp-moves-beyond-transactions-to-orchestration/">KI und ERP (Bain zu Sapphire 2026)</a></li>
+<li><a href="https://www.morningstar.com/company-reports/1233836-saps-switching-costs-are-vulnerable-amid-cloud-transition">Moat-Einschätzung (Morningstar, 2024)</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></content:encoded>
+      <itunes:summary>Lena und Jonas nehmen SAP auseinander: von fünf Ex-IBMlern 1972 bis zur Cloud- und KI-Wette 2026, mit Zahlen, Burggraben, Risiken und Kaufpreisen nach deinen Regeln. Keine Anlageberatung.
+ Kapitel
+- 00:00 Einstieg
+- 00:51 Geschichte
+- 03:39 Geschäftsmodell und Produkte
+- 07:19 Kunden und Wechselkosten
+- 08:38 Zahlen
+- 12:30 Konkurrenz und Burggraben
+- 15:47 Zukunft, KI und Risiken
+- 20:08 Aktie und Bewertung
+- 22:22 Bull gegen Bear
+- 23:55 Score, innerer Wert und Kaufpreise
+- 27:11 Drei Fragen an dich
+- 28:02 Abschluss
+ Score und Kaufpreise (Stand 03.11.2026, Kurs 206,65 €)
+- 3M-Score 67/100 (Meaning 7, Moat 7, Management 6): unter 70, laut Regel nicht Watchlist-fähig
+- Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %, Start-FCF 9,18 Mrd €): schlecht 144,73 € (6 %) · mittel 180,83 € (9 %) · gut 243,44 € (13 %)
+- Zonen auf Basis mittel: Kaufzone bis 162,75 € · fair bis 198,91 € · darüber zu teuer → aktuell zu teuer
+- Kurzurteil: Gut mit Einschränkungen (gelb) – echter Burggraben durch hohe Wechselkosten, stark wachsendes Cloud-ERP (+28 %) und steigende Marge, aber nur ~6 % Umsatzwachstum p. a. über 10 Jahre und ein Management mit wenig eigenem Aktienbesitz.
+ Wichtige Zahlen
+- Umsatz TTM bis 30.09.2026 rund 39,4 Mrd €, Q3 2026 10,27 Mrd € (+13 %), Cloud +26 %, Cloud-ERP-Suite +29 %
+- Current Cloud Backlog 24,1 Mrd € (+26 % währungsbereinigt), Total Cloud Backlog Ende 2025 77,3 Mrd €
+- Free Cashflow 2025 8,24 Mrd €, Ziel 2026 rund 10 Mrd €; Rückkauf bis 10 Mrd € bis Ende 2027; Dividende 2,50 €
+ Unsicher bzw. widersprüchlich
+- Kundenzahl (335.000 bis über 400.000), ERP-Marktanteile (Gartner hinter Bezahlschranke), FCF TTM 9,0 vs. 9,2 Mrd € je nach Definition, Forward-KGV 24 bis 26 je nach Quelle
+ Quellen (Auswahl, alle Belege in recherche.md)
+- SAP Quartalsmitteilung Q3 2026 (SEC 6-K) (https://www.sec.gov/Archives/edgar/data/0001000184/000110465926118617/tm2628113d1_ex99-1.htm)
+- SAP Quartalsmitteilung Q2 2026 (https://www.sec.gov/Archives/edgar/data/0001000184/000110465926087251/tm2621275d1_ex99-1.htm)
+- SAP Q4/Gesamtjahr 2025 (https://www.sec.gov/Archives/edgar/data/1000184/000110465926009465/tm264433d1_ex99-1.htm)
+- SAP Form 20-F 2025 (https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/sap-20251231x20f.htm)
+- Q4/Gesamtjahr 2024 (Restrukturierung) (https://www.sec.gov/Archives/edgar/data/1000184/000110465925006886/tm254685d1_ex99-1.htm)
+- Kennzahlen und Bewertung (stockanalysis) (https://stockanalysis.com/quote/etr/SAP/statistics/)
+- ERP-Marktanteile (Apps Run The World) (https://www.appsruntheworld.com/oracle-on-track-to-lead-both-cloud-erp-and-total-erp/)
+- EU-Kartellverfahren Wartung (Computer Weekly) (https://www.computerweekly.com/news/366645803/European-Commission-accepts-SAPs-on-premise-ERP-commitment)
+- Software-Ausverkauf 2026 (Euronews) (https://euronews.com/business/2026/02/14/software-sector-selloff-which-european-companies-are-hit)
+- ECC-Fristen und DSAG-Umfrage (The Register) (https://www.theregister.com/2026/02/27/dsag_ecc_sap/)
+- KI und ERP (Bain zu Sapphire 2026) (https://www.bain.com/insights/sap-sapphire-2026-erp-moves-beyond-transactions-to-orchestration/)
+- Moat-Einschätzung (Morningstar, 2024) (https://www.morningstar.com/company-reports/1233836-saps-switching-costs-are-vulnerable-amid-cloud-transition)
+Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</itunes:summary>
+      <itunes:subtitle>Lena und Jonas nehmen SAP auseinander: von fünf Ex-IBMlern 1972 bis zur Cloud- und KI-Wette 2026, mit Zahlen, Burggraben, Risiken und Kaufpreisen nach deinen Regeln. Keine Anlageberatung.</itunes:subtitle>
+      <enclosure url="https://phillipherrmann.github.io/aktien-feed/folgen/sap.mp3" length="17132238" type="audio/mpeg"/>
+      <guid isPermaLink="false">klaus-aktien-podcast-sap-a51eddf8</guid>
+      <pubDate>Tue, 03 Nov 2026 18:51:55 +0000</pubDate>
+      <itunes:duration>00:28:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://phillipherrmann.github.io/aktien-feed/cover.png"/>
+    </item>
   </channel>
 </rss>
