@@ -6,7 +6,7 @@
     <atom:link href="https://phillipherrmann.github.io/aktien-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Podcast: In jeder Folge nehmen die Analysten Lena und Jonas ein Unternehmen auseinander – Geschichte, Geschäftsmodell, Zahlen, Burggraben, Zukunft und Bewertung. Gesprochen von KI-Stimmen. Keine Anlageberatung.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 22 Nov 2026 17:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 22:54:42 +0100</lastBuildDate>
     <itunes:author>Aktien-Podcast (KI)</itunes:author>
     <itunes:summary>Privater Podcast: In jeder Folge nehmen die Analysten Lena und Jonas ein Unternehmen auseinander – Geschichte, Geschäftsmodell, Zahlen, Burggraben, Zukunft und Bewertung. Gesprochen von KI-Stimmen. Keine Anlageberatung.</itunes:summary>
     <itunes:owner><itunes:name>Aktien-Podcast (KI)</itunes:name></itunes:owner>
@@ -16,6 +16,174 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Netflix – das Unternehmen verstehen</title>
+      <itunes:title>Netflix – das Unternehmen verstehen</itunes:title>
+      <description><![CDATA[<p>Warum Netflix trotz Rekordmargen auf dem Jahrestief steht, wie gefährlich YouTube wirklich ist und was die Aktie nach festen Regeln wert ist. Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>02:01 Geschichte</li>
+<li>04:58 Geschäftsmodell und Produkte</li>
+<li>07:30 Kunden und Wechselkosten</li>
+<li>09:10 Zahlen</li>
+<li>12:05 Konkurrenz und Burggraben</li>
+<li>15:23 Zukunft, KI und Risiken</li>
+<li>18:11 Aktie und Bewertung</li>
+<li>21:50 Bull gegen Bear</li>
+<li>24:23 Score, innerer Wert und Kaufpreise</li>
+<li>26:33 Drei Fragen an dich</li>
+<li>27:22 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 26.11.2026, Kurs 54,13 €)</strong></p>
+<ul>
+<li>3M-Score <strong>70/100</strong> (Meaning/Moat/Management 8/7/6) – ab 70: Vorschlag für die Watchlist, du entscheidest</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 33,61 € (6.0 %) · <strong>mittel 45,24 € (10.0 %)</strong> · gut 56,55 € (13.0 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>40,72 €</strong> · fair bis <strong>49,76 €</strong> · darüber zu teuer → aktuell <strong>zu teuer</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (70/100, gelb): einfaches Abo-Modell mit hoher Kapitalrendite (ROIC 34 %) und bestandenen Big Five, aber Wachstum und Werbegeschäft schwächeln und das Management verkauft Aktien bei sehr hoher Vergütung.</li>
+<li>Größtes Risiko: YouTube zieht TV-Sehzeit ab (Nielsen 2026: rund doppelt so viel US-TV-Zeit wie Netflix) und das Wachstum verlangsamt sich (Werbeziel 2026 auf 2,7 Mrd USD gesenkt, Umsatzplus 2027 laut Analysten nur rund 11 %).</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Umsatz Q3 2026: 12,87 Mrd USD (+12 %), operative Marge 34,6 % (Vorjahr 28,2 %)</li>
+<li>Prognose 2026: Umsatz ca. 51,1 Mrd USD (+13 %), operative Marge 31,5 %, Free Cashflow ca. 12 Mrd USD (inkl. 2,8 Mrd WBD-Abbruchgebühr)</li>
+<li>Werbeumsatz-Ziel 2026 von ca. 3 auf ca. 2,7 Mrd USD gesenkt (Q3-Brief, 20.10.2026)</li>
+<li>US-TV-Zeit August 2026 (Nielsen): YouTube 15,8 %, Netflix 7,7 % (Vorjahr 8,7 %)</li>
+<li>Kündigungsrate USA (Antenna, 2026): Netflix ca. 2 % pro Monat, Branchenschnitt ca. 4 %</li>
+<li>Aktie: Kurs ca. 54 € (59,41 USD, 26.11.2026), seit Jahresanfang ca. −37 %, vom Allzeithoch (Juni 2025) ca. −56 %; KGV ca. 17</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Besitzer-Rendite: Netflix weist keinen Erhaltungs-Capex aus; gesamter Capex als Erhaltung angenommen, Steuern auf die WBD-Gebühr nicht geprüft</li>
+<li>Nielsen-Zahlen für September/Oktober 2026 fehlen noch (Methodenwechsel), Vergleichbarkeit danach eingeschränkt</li>
+<li>Insider-Verkäufe 2026 und neue Positionen von Ackman, Fundsmith, Baillie Gifford stammen aus Trackern/Berichten, nicht direkt bei der SEC geprüft</li>
+<li>Aktienanzahl: 4,11 Mrd ausstehend vs. 4,27 Mrd verwässert – Bewertung nutzt die verwässerte Zahl (vorsichtig)</li>
+<li>Hinweis zum Schnellcheck: Start-FCF normalisiert ohne die einmalige WBD-Abbruchgebühr (8.575 Mio USD statt 11.375 Mio). Trotz 52-Wochen-Tief liegt der Kurs (54,15 €) noch über dem mittleren inneren Wert von 45,25 €.</li>
+</ul>
+<p><strong>Quellen (Auswahl)</strong></p>
+<ul>
+<li><a href="https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf">Netflix Aktionärsbrief Q3 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm">Netflix Geschäftsbericht 10-K 2025 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1065280/000119312526082247/d120618d8k.htm">8-K: Abbruch der WBD-Übernahme, 2,8 Mrd Gebühr</a></li>
+<li><a href="https://s22.q4cdn.com/959853165/files/doc_financials/2025/ar/Netflix-2026-Proxy-Statement.pdf">Netflix Proxy 2026 (Vergütung, Insider-Besitz)</a></li>
+<li><a href="https://www.thewrap.com/media-platforms/tv/youtube-netflix-disney-tv-viewership-nielsen-gauge-august-2026/">Nielsen Gauge August 2026 (TheWrap)</a></li>
+<li><a href="https://www.antenna.live/insights/a-whole-new-netflix">Antenna: Kündigungsraten im Streaming</a></li>
+<li><a href="https://www.thewrap.com/industry-news/business/netflix-stock-wells-fargo-hsbc-downgrade-engagement-trends-youtube-competition/">Herabstufungen Wells Fargo und HSBC (TheWrap)</a></li>
+<li><a href="https://www.tikr.com/blog/netflix-slides-to-a-52-week-low-as-its-ad-business-runs-a-bit-behind-its-3-billion-target">Netflix auf Jahrestief – Werbung hinter Plan (TIKR)</a></li>
+<li><a href="https://stockanalysis.com/stocks/nflx/statistics/">Kennzahlen und Bewertung (stockanalysis)</a></li>
+<li><a href="https://stockanalysis.com/stocks/nflx/forecast/">Analystenprognosen (stockanalysis)</a></li>
+<li><a href="https://www.tikr.com/blog/cathie-wood-and-16-other-big-funds-bought-netflix-last-quarter-while-20-sold-whos-right">13F Q3 2026: Käufer und Verkäufer (TIKR)</a></li>
+<li><a href="https://stocktwits.com/news-articles/markets/equity/michael-burry-nvidia-calls-earnings-what-caught-his-eye-alibaba-netflix-jd/cNbXq1gR9hs">Burry zu Netflix (Stocktwits)</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></description>
+      <content:encoded><![CDATA[<p>Warum Netflix trotz Rekordmargen auf dem Jahrestief steht, wie gefährlich YouTube wirklich ist und was die Aktie nach festen Regeln wert ist. Keine Anlageberatung.</p>
+<p><strong>Kapitel</strong></p>
+<ul>
+<li>00:00 Einstieg</li>
+<li>02:01 Geschichte</li>
+<li>04:58 Geschäftsmodell und Produkte</li>
+<li>07:30 Kunden und Wechselkosten</li>
+<li>09:10 Zahlen</li>
+<li>12:05 Konkurrenz und Burggraben</li>
+<li>15:23 Zukunft, KI und Risiken</li>
+<li>18:11 Aktie und Bewertung</li>
+<li>21:50 Bull gegen Bear</li>
+<li>24:23 Score, innerer Wert und Kaufpreise</li>
+<li>26:33 Drei Fragen an dich</li>
+<li>27:22 Abschluss</li>
+</ul>
+<p><strong>Score und Kaufpreise (Stand 26.11.2026, Kurs 54,13 €)</strong></p>
+<ul>
+<li>3M-Score <strong>70/100</strong> (Meaning/Moat/Management 8/7/6) – ab 70: Vorschlag für die Watchlist, du entscheidest</li>
+<li>Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 33,61 € (6.0 %) · <strong>mittel 45,24 € (10.0 %)</strong> · gut 56,55 € (13.0 %)</li>
+<li>Zonen auf Basis mittel: Kaufzone bis <strong>40,72 €</strong> · fair bis <strong>49,76 €</strong> · darüber zu teuer → aktuell <strong>zu teuer</strong></li>
+<li>Kurzurteil (Schnellcheck): Gut mit Einschränkungen (70/100, gelb): einfaches Abo-Modell mit hoher Kapitalrendite (ROIC 34 %) und bestandenen Big Five, aber Wachstum und Werbegeschäft schwächeln und das Management verkauft Aktien bei sehr hoher Vergütung.</li>
+<li>Größtes Risiko: YouTube zieht TV-Sehzeit ab (Nielsen 2026: rund doppelt so viel US-TV-Zeit wie Netflix) und das Wachstum verlangsamt sich (Werbeziel 2026 auf 2,7 Mrd USD gesenkt, Umsatzplus 2027 laut Analysten nur rund 11 %).</li>
+</ul>
+<p><strong>Wichtige Zahlen</strong></p>
+<ul>
+<li>Umsatz Q3 2026: 12,87 Mrd USD (+12 %), operative Marge 34,6 % (Vorjahr 28,2 %)</li>
+<li>Prognose 2026: Umsatz ca. 51,1 Mrd USD (+13 %), operative Marge 31,5 %, Free Cashflow ca. 12 Mrd USD (inkl. 2,8 Mrd WBD-Abbruchgebühr)</li>
+<li>Werbeumsatz-Ziel 2026 von ca. 3 auf ca. 2,7 Mrd USD gesenkt (Q3-Brief, 20.10.2026)</li>
+<li>US-TV-Zeit August 2026 (Nielsen): YouTube 15,8 %, Netflix 7,7 % (Vorjahr 8,7 %)</li>
+<li>Kündigungsrate USA (Antenna, 2026): Netflix ca. 2 % pro Monat, Branchenschnitt ca. 4 %</li>
+<li>Aktie: Kurs ca. 54 € (59,41 USD, 26.11.2026), seit Jahresanfang ca. −37 %, vom Allzeithoch (Juni 2025) ca. −56 %; KGV ca. 17</li>
+</ul>
+<p><strong>Unsicher bzw. widersprüchlich</strong></p>
+<ul>
+<li>Besitzer-Rendite: Netflix weist keinen Erhaltungs-Capex aus; gesamter Capex als Erhaltung angenommen, Steuern auf die WBD-Gebühr nicht geprüft</li>
+<li>Nielsen-Zahlen für September/Oktober 2026 fehlen noch (Methodenwechsel), Vergleichbarkeit danach eingeschränkt</li>
+<li>Insider-Verkäufe 2026 und neue Positionen von Ackman, Fundsmith, Baillie Gifford stammen aus Trackern/Berichten, nicht direkt bei der SEC geprüft</li>
+<li>Aktienanzahl: 4,11 Mrd ausstehend vs. 4,27 Mrd verwässert – Bewertung nutzt die verwässerte Zahl (vorsichtig)</li>
+<li>Hinweis zum Schnellcheck: Start-FCF normalisiert ohne die einmalige WBD-Abbruchgebühr (8.575 Mio USD statt 11.375 Mio). Trotz 52-Wochen-Tief liegt der Kurs (54,15 €) noch über dem mittleren inneren Wert von 45,25 €.</li>
+</ul>
+<p><strong>Quellen (Auswahl)</strong></p>
+<ul>
+<li><a href="https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf">Netflix Aktionärsbrief Q3 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm">Netflix Geschäftsbericht 10-K 2025 (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1065280/000119312526082247/d120618d8k.htm">8-K: Abbruch der WBD-Übernahme, 2,8 Mrd Gebühr</a></li>
+<li><a href="https://s22.q4cdn.com/959853165/files/doc_financials/2025/ar/Netflix-2026-Proxy-Statement.pdf">Netflix Proxy 2026 (Vergütung, Insider-Besitz)</a></li>
+<li><a href="https://www.thewrap.com/media-platforms/tv/youtube-netflix-disney-tv-viewership-nielsen-gauge-august-2026/">Nielsen Gauge August 2026 (TheWrap)</a></li>
+<li><a href="https://www.antenna.live/insights/a-whole-new-netflix">Antenna: Kündigungsraten im Streaming</a></li>
+<li><a href="https://www.thewrap.com/industry-news/business/netflix-stock-wells-fargo-hsbc-downgrade-engagement-trends-youtube-competition/">Herabstufungen Wells Fargo und HSBC (TheWrap)</a></li>
+<li><a href="https://www.tikr.com/blog/netflix-slides-to-a-52-week-low-as-its-ad-business-runs-a-bit-behind-its-3-billion-target">Netflix auf Jahrestief – Werbung hinter Plan (TIKR)</a></li>
+<li><a href="https://stockanalysis.com/stocks/nflx/statistics/">Kennzahlen und Bewertung (stockanalysis)</a></li>
+<li><a href="https://stockanalysis.com/stocks/nflx/forecast/">Analystenprognosen (stockanalysis)</a></li>
+<li><a href="https://www.tikr.com/blog/cathie-wood-and-16-other-big-funds-bought-netflix-last-quarter-while-20-sold-whos-right">13F Q3 2026: Käufer und Verkäufer (TIKR)</a></li>
+<li><a href="https://stocktwits.com/news-articles/markets/equity/michael-burry-nvidia-calls-earnings-what-caught-his-eye-alibaba-netflix-jd/cNbXq1gR9hs">Burry zu Netflix (Stocktwits)</a></li>
+</ul>
+<p>Gesprochen von KI-Stimmen (OpenAI gpt-4o-mini-tts). Modellwerte, keine Anlageberatung; du entscheidest selbst.</p>]]></content:encoded>
+      <itunes:summary>Warum Netflix trotz Rekordmargen auf dem Jahrestief steht, wie gefährlich YouTube wirklich ist und was die Aktie nach festen Regeln wert ist. Keine Anlageberatung.
+ Kapitel
+- 00:00 Einstieg
+- 02:01 Geschichte
+- 04:58 Geschäftsmodell und Produkte
+- 07:30 Kunden und Wechselkosten
+- 09:10 Zahlen
+- 12:05 Konkurrenz und Burggraben
+- 15:23 Zukunft, KI und Risiken
+- 18:11 Aktie und Bewertung
+- 21:50 Bull gegen Bear
+- 24:23 Score, innerer Wert und Kaufpreise
+- 26:33 Drei Fragen an dich
+- 27:22 Abschluss
+ Score und Kaufpreise (Stand 26.11.2026, Kurs 54,13 €)
+- 3M-Score 70/100 (Meaning/Moat/Management 8/7/6) – ab 70: Vorschlag für die Watchlist, du entscheidest
+- Innerer Wert (Diskontsatz 10 %, ewige Rente 3 %): schlecht 33,61 € (6.0 %) · mittel 45,24 € (10.0 %) · gut 56,55 € (13.0 %)
+- Zonen auf Basis mittel: Kaufzone bis 40,72 € · fair bis 49,76 € · darüber zu teuer → aktuell zu teuer
+- Kurzurteil (Schnellcheck): Gut mit Einschränkungen (70/100, gelb): einfaches Abo-Modell mit hoher Kapitalrendite (ROIC 34 %) und bestandenen Big Five, aber Wachstum und Werbegeschäft schwächeln und das Management verkauft Aktien bei sehr hoher Vergütung.
+- Größtes Risiko: YouTube zieht TV-Sehzeit ab (Nielsen 2026: rund doppelt so viel US-TV-Zeit wie Netflix) und das Wachstum verlangsamt sich (Werbeziel 2026 auf 2,7 Mrd USD gesenkt, Umsatzplus 2027 laut Analysten nur rund 11 %).
+ Wichtige Zahlen
+- Umsatz Q3 2026: 12,87 Mrd USD (+12 %), operative Marge 34,6 % (Vorjahr 28,2 %)
+- Prognose 2026: Umsatz ca. 51,1 Mrd USD (+13 %), operative Marge 31,5 %, Free Cashflow ca. 12 Mrd USD (inkl. 2,8 Mrd WBD-Abbruchgebühr)
+- Werbeumsatz-Ziel 2026 von ca. 3 auf ca. 2,7 Mrd USD gesenkt (Q3-Brief, 20.10.2026)
+- US-TV-Zeit August 2026 (Nielsen): YouTube 15,8 %, Netflix 7,7 % (Vorjahr 8,7 %)
+- Kündigungsrate USA (Antenna, 2026): Netflix ca. 2 % pro Monat, Branchenschnitt ca. 4 %
+- Aktie: Kurs ca. 54 € (59,41 USD, 26.11.2026), seit Jahresanfang ca. −37 %, vom Allzeithoch (Juni 2025) ca. −56 %; KGV ca. 17
+ Unsicher bzw. widersprüchlich
+- Besitzer-Rendite: Netflix weist keinen Erhaltungs-Capex aus; gesamter Capex als Erhaltung angenommen, Steuern auf die WBD-Gebühr nicht geprüft
+- Nielsen-Zahlen für September/Oktober 2026 fehlen noch (Methodenwechsel), Vergleichbarkeit danach eingeschränkt
+- Insider-Verkäufe 2026 und neue Positionen von Ackman, Fundsmith, Baillie Gifford stammen aus Trackern/Berichten, nicht direkt bei der SEC geprüft
+- Aktienanzahl: 4,11 Mrd ausstehend vs. 4,27 Mrd verwässert – Bewertung nutzt die verwässerte Zahl (vorsichtig)
+- Hinweis zum Schnellcheck: Start-FCF normalisiert ohne die einmalige WBD-Abbruchgebühr (8.575 Mio USD statt 11.375 Mio). Trotz 52-Wochen-Tief liegt der Kurs (54,15 €) noch über dem mittleren inneren Wert von 45,25 €.
+ Quellen (Auswahl)
+- Netflix Aktionärsbrief Q3 2026 (https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf)
+- Netflix Geschäftsbericht 10-K 2025 (SEC) (https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm)
+- 8-K: Abbruch der WBD-Übernahme, 2,8 Mrd Gebühr (https://www.sec.gov/Archives/edgar/data/1065280/000119312526082247/d120618d8k.htm)
+- Netflix Proxy 2026 (Vergütung, Insider-Besitz) (https://s22.q4cdn.com/959853165/files/doc_financials/2025/ar/Netflix-2026-Proxy-Statement.pdf)
+- Nielsen Gauge August 2026 (TheWrap) (https://www.thewrap.com/media-platforms/tv/youtube-netflix-disney-tv-viewership-nielsen-gauge-august-2026/)
+- Antenna: Kündigungsraten im Streaming (https://www.antenna.live/insights/a-whole-new-netflix)
+- Herabstufungen Wells Fargo und HSBC (TheWrap) (https://www.thewrap.com/industry-news/business/netflix-stock-wells-fargo-hsbc-downgrade-engagement-trends-youtube-competition/)
+- Netflix auf Jahrestief – Werbung hinter Plan (TIKR) (https://www.tikr.com/blog/netflix-slides-to-a-52-week-low-as-its-ad-business-runs-a-bit-behind-its-3-billio</itunes:summary>
+      <itunes:subtitle>Warum Netflix trotz Rekordmargen auf dem Jahrestief steht, wie gefährlich YouTube wirklich ist und was die Aktie nach festen Regeln wert ist. Keine Anlageberatung.</itunes:subtitle>
+      <enclosure url="https://phillipherrmann.github.io/aktien-feed/folgen/netflix.mp3" length="16865527" type="audio/mpeg"/>
+      <guid isPermaLink="false">klaus-aktien-podcast-netflix-704ecb84</guid>
+      <pubDate>Thu, 26 Nov 2026 22:54:42 +0100</pubDate>
+      <itunes:duration>00:28:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://phillipherrmann.github.io/aktien-feed/cover.png"/>
+    </item>
     <item>
       <title>Meta Platforms – das Unternehmen verstehen</title>
       <itunes:title>Meta Platforms – das Unternehmen verstehen</itunes:title>
