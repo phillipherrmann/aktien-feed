@@ -220,13 +220,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:radar-earn-sap-2026q4@aktien-radar
-DTSTAMP:20261125T180544Z
+DTSTAMP:20261204T060817Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 TRANSP:TRANSPARENT
 SUMMARY:📊 Quartalszahlen SAP (Q4 2026) (voraussichtlich)
 DESCRIPTION:Worauf es ankommt: Wachstum des Cloud-Auftragsbestands (Current
-  Cloud Backlog). Erwartung der Analysten: Umsatz ca. 10\,76 Mrd. EUR\, Gew
+  Cloud Backlog). Erwartung der Analysten: Umsatz ca. 10\,78 Mrd. EUR\, Gew
  inn je Aktie 1\,98 EUR. Datum noch nicht von der Firma bestätigt.\nQuelle
  : Yahoo Finance https://finance.yahoo.com/quote/SAP.DE/
 URL:https://finance.yahoo.com/quote/SAP.DE/
