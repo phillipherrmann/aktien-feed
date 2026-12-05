@@ -342,13 +342,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:radar-earn-cgc-2027q3@aktien-radar
-DTSTAMP:20261125T180544Z
+DTSTAMP:20261205T060807Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
 SUMMARY:📊 Quartalszahlen Canopy Growth (Q3 2027) (voraussichtlich)
 DESCRIPTION:Worauf es ankommt: Cash-Verbrauch und Cannabis-Umsatz in Kanada
- . Erwartung der Analysten: Umsatz ca. 90 Mio. CAD\, Gewinn je Aktie −0\,
+ . Erwartung der Analysten: Umsatz ca. 89 Mio. CAD\, Gewinn je Aktie −0\,
  01 USD. Das Quartal endet im Dezember 2026 (abweichendes Geschäftsjahr). 
  Datum noch nicht von der Firma bestätigt.\nQuelle: Yahoo Finance https://
  finance.yahoo.com/quote/CGC/
